@@ -874,13 +874,70 @@
   "aprobado": "2026-11-07"
  },
  {
-  "id": "historia-pasteur-20261203",
+  "id": "historia146-audi-20261203",
   "tipo": "historia",
-  "cuando": "2026-12-03T10:00:00-03:00",
+  "cuando": "2026-12-03T09:00:00-03:00",
   "imagenes": [
-   "/ig/historias/pasteur.jpg"
+   "/ig/146/historias/audi.jpg"
   ],
-  "aprobado": "2026-11-07"
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-golf-20261203",
+  "tipo": "historia",
+  "cuando": "2026-12-03T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/golf.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-panalera-20261203",
+  "tipo": "historia",
+  "cuando": "2026-12-03T12:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/panalera.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-emma-20261203",
+  "tipo": "historia",
+  "cuando": "2026-12-03T15:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/emma.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-tubotherm-20261203",
+  "tipo": "historia",
+  "cuando": "2026-12-03T18:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/tubotherm.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "carrusel146-colonia",
+  "tipo": "carrusel",
+  "cuando": "2026-12-03T19:00:00-03:00",
+  "imagenes": [
+   "/ig/146/notas/01-colonia/01.jpg",
+   "/ig/146/notas/01-colonia/02.jpg",
+   "/ig/146/notas/01-colonia/03.jpg"
+  ],
+  "texto": "☀️ ¡Llega la Colonia de verano a San Diego!\nDel 14 de diciembre al 12 de febrero, de lunes a viernes de 14 a 18 h.\n🏊 Pileta, deportes, talleres, inflables, campamentos y mucha diversión.\n👧👦 Grupos: Taller Kinder (2 y 3 años), Kinder (4 y 5), Kids (6 y 7) y Teens (8 a 13).\nℹ️ Más info en el CAS.\nLeé la revista completa: link en la bio.\n#SanDiegoCountryClub #SanDiegoLaRevista #CountrySanDiego #ColoniaDeVerano",
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-colonia-20261203",
+  "tipo": "historia",
+  "cuando": "2026-12-03T21:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/colonia.jpg"
+  ],
+  "aprobado": "2026-12-02"
  },
  {
   "id": "hoy-viernes-20261204",
@@ -892,13 +949,58 @@
   "aprobado": "2026-11-07"
  },
  {
-  "id": "historia-ancarola-20261204",
+  "id": "historia146-ancarola-20261204",
   "tipo": "historia",
-  "cuando": "2026-12-04T10:00:00-03:00",
+  "cuando": "2026-12-04T09:00:00-03:00",
   "imagenes": [
-   "/ig/historias/ancarola.jpg"
+   "/ig/146/historias/ancarola.jpg"
   ],
-  "aprobado": "2026-11-07"
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-equitacion-20261204",
+  "tipo": "historia",
+  "cuando": "2026-12-04T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/equitacion.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-tiernissima-20261204",
+  "tipo": "historia",
+  "cuando": "2026-12-04T12:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/tiernissima.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-ferreteria-20261204",
+  "tipo": "historia",
+  "cuando": "2026-12-04T15:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/ferreteria.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-merlin-20261204",
+  "tipo": "historia",
+  "cuando": "2026-12-04T18:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/merlin.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-tienta-20261204",
+  "tipo": "historia",
+  "cuando": "2026-12-04T21:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/tienta.jpg"
+  ],
+  "aprobado": "2026-12-02"
  },
  {
   "id": "hoy-sabado-20261205",
@@ -910,13 +1012,61 @@
   "aprobado": "2026-11-07"
  },
  {
-  "id": "historia-musica-20261205",
+  "id": "historia146-pasteur-20261205",
   "tipo": "historia",
-  "cuando": "2026-12-05T10:00:00-03:00",
+  "cuando": "2026-12-05T09:00:00-03:00",
   "imagenes": [
-   "/ig/historias/musica.jpg"
+   "/ig/146/historias/pasteur.jpg"
   ],
-  "aprobado": "2026-11-07"
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-polideportivo-20261205",
+  "tipo": "historia",
+  "cuando": "2026-12-05T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/polideportivo.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-puntogolf-20261205",
+  "tipo": "historia",
+  "cuando": "2026-12-05T13:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/puntogolf.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-coldwell-20261205",
+  "tipo": "historia",
+  "cuando": "2026-12-05T17:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/coldwell.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "carrusel146-maxi",
+  "tipo": "carrusel",
+  "cuando": "2026-12-05T19:00:00-03:00",
+  "imagenes": [
+   "/ig/146/notas/02-maxi/01.jpg",
+   "/ig/146/notas/02-maxi/02.jpg",
+   "/ig/146/notas/02-maxi/03.jpg"
+  ],
+  "texto": "⚽🏆 ¡Maxi campeón! Un equipo, una familia.\nLa valla menos vencida, el ataque más goleador y el título asegurado una fecha antes del final. Mayores Maxi de San Diego se consagró campeón del Clausura 2026 de la Liga Intercountry.\nToda la historia, con el plantel, el DT y la figura, en la nota de tapa. Link en la bio.\n#SanDiegoCountryClub #SanDiegoLaRevista #CountrySanDiego #FutbolMaxi",
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-tienta-20261205",
+  "tipo": "historia",
+  "cuando": "2026-12-05T21:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/tienta.jpg"
+  ],
+  "aprobado": "2026-12-02"
  },
  {
   "id": "hoy-domingo-20261206",
@@ -928,13 +1078,40 @@
   "aprobado": "2026-11-07"
  },
  {
-  "id": "historia-perrosygatos-20261206",
+  "id": "historia146-tubotherm-20261206",
   "tipo": "historia",
   "cuando": "2026-12-06T10:00:00-03:00",
   "imagenes": [
-   "/ig/historias/perrosygatos.jpg"
+   "/ig/146/historias/tubotherm.jpg"
   ],
-  "aprobado": "2026-11-07"
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-futbol-20261206",
+  "tipo": "historia",
+  "cuando": "2026-12-06T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/futbol.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-colonia-20261206",
+  "tipo": "historia",
+  "cuando": "2026-12-06T15:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/colonia.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-technicalroll-20261206",
+  "tipo": "historia",
+  "cuando": "2026-12-06T20:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/technicalroll.jpg"
+  ],
+  "aprobado": "2026-12-02"
  },
  {
   "id": "hoy-lunes-20261207",
@@ -946,22 +1123,58 @@
   "aprobado": "2026-11-07"
  },
  {
-  "id": "historia-diego-20261207",
+  "id": "historia146-audi-20261207",
   "tipo": "historia",
-  "cuando": "2026-12-07T10:00:00-03:00",
+  "cuando": "2026-12-07T09:00:00-03:00",
   "imagenes": [
-   "/ig/historias/diego.jpg"
+   "/ig/146/historias/audi.jpg"
   ],
-  "aprobado": "2026-11-07"
+  "aprobado": "2026-12-02"
  },
  {
-  "id": "historia-tubotherm-20261207",
+  "id": "qr-house-tenis-20261207",
+  "tipo": "historia",
+  "cuando": "2026-12-07T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/tenis.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-panalera-20261207",
+  "tipo": "historia",
+  "cuando": "2026-12-07T12:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/panalera.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-emma-20261207",
+  "tipo": "historia",
+  "cuando": "2026-12-07T15:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/emma.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-merlin-20261207",
   "tipo": "historia",
   "cuando": "2026-12-07T18:00:00-03:00",
   "imagenes": [
-   "/ig/historias/tubotherm.jpg"
+   "/ig/146/historias/merlin.jpg"
   ],
-  "aprobado": "2026-11-07"
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-technicalroll-20261207",
+  "tipo": "historia",
+  "cuando": "2026-12-07T21:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/technicalroll.jpg"
+  ],
+  "aprobado": "2026-12-02"
  },
  {
   "id": "hoy-martes-20261208",
@@ -973,13 +1186,61 @@
   "aprobado": "2026-11-07"
  },
  {
-  "id": "historia-massoluciones-20261208",
+  "id": "historia146-ancarola-20261208",
   "tipo": "historia",
-  "cuando": "2026-12-08T10:00:00-03:00",
+  "cuando": "2026-12-08T09:00:00-03:00",
   "imagenes": [
-   "/ig/historias/massoluciones.jpg"
+   "/ig/146/historias/ancarola.jpg"
   ],
-  "aprobado": "2026-11-07"
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-golf-20261208",
+  "tipo": "historia",
+  "cuando": "2026-12-08T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/golf.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-tiernissima-20261208",
+  "tipo": "historia",
+  "cuando": "2026-12-08T13:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/tiernissima.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-ferreteria-20261208",
+  "tipo": "historia",
+  "cuando": "2026-12-08T17:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/ferreteria.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "carrusel146-polo",
+  "tipo": "carrusel",
+  "cuando": "2026-12-08T19:00:00-03:00",
+  "imagenes": [
+   "/ig/146/notas/03-polo/01.jpg",
+   "/ig/146/notas/03-polo/02.jpg",
+   "/ig/146/notas/03-polo/03.jpg"
+  ],
+  "texto": "🐎 San Diego, en las grandes ligas del polo.\nCon una alineación de 24 goles, San Diego Lüsqtoff se ganó su lugar en la Copa Cámara de Diputados. Y Emiliano Recupero, presidente del polo de San Diego, le contó a Adolfo Cambiaso el gran momento que vive el Club.\nLeé la nota completa: link en la bio.\n#SanDiegoCountryClub #SanDiegoLaRevista #CountrySanDiego #Polo",
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-grupor-20261208",
+  "tipo": "historia",
+  "cuando": "2026-12-08T21:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/grupor.jpg"
+  ],
+  "aprobado": "2026-12-02"
  },
  {
   "id": "hoy-miercoles-20261209",
@@ -991,13 +1252,49 @@
   "aprobado": "2026-11-07"
  },
  {
-  "id": "historia-grupor-20261209",
+  "id": "historia146-pasteur-20261209",
   "tipo": "historia",
-  "cuando": "2026-12-09T10:00:00-03:00",
+  "cuando": "2026-12-09T09:00:00-03:00",
   "imagenes": [
-   "/ig/historias/grupor.jpg"
+   "/ig/146/historias/pasteur.jpg"
   ],
-  "aprobado": "2026-11-07"
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-equitacion-20261209",
+  "tipo": "historia",
+  "cuando": "2026-12-09T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/equitacion.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-puntogolf-20261209",
+  "tipo": "historia",
+  "cuando": "2026-12-09T13:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/puntogolf.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-coldwell-20261209",
+  "tipo": "historia",
+  "cuando": "2026-12-09T17:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/coldwell.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-grupor-20261209",
+  "tipo": "historia",
+  "cuando": "2026-12-09T21:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/grupor.jpg"
+  ],
+  "aprobado": "2026-12-02"
  },
  {
   "id": "hoy-jueves-20261210",
@@ -1009,13 +1306,58 @@
   "aprobado": "2026-11-07"
  },
  {
-  "id": "historia-coldwell-20261210",
+  "id": "historia146-audi-20261210",
   "tipo": "historia",
-  "cuando": "2026-12-10T10:00:00-03:00",
+  "cuando": "2026-12-10T09:00:00-03:00",
   "imagenes": [
-   "/ig/historias/coldwell.jpg"
+   "/ig/146/historias/audi.jpg"
   ],
-  "aprobado": "2026-11-07"
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-polideportivo-20261210",
+  "tipo": "historia",
+  "cuando": "2026-12-10T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/polideportivo.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-panalera-20261210",
+  "tipo": "historia",
+  "cuando": "2026-12-10T12:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/panalera.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-emma-20261210",
+  "tipo": "historia",
+  "cuando": "2026-12-10T15:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/emma.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-tubotherm-20261210",
+  "tipo": "historia",
+  "cuando": "2026-12-10T18:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/tubotherm.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-colonia-20261210",
+  "tipo": "historia",
+  "cuando": "2026-12-10T21:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/colonia.jpg"
+  ],
+  "aprobado": "2026-12-02"
  },
  {
   "id": "hoy-viernes-20261211",
@@ -1027,13 +1369,70 @@
   "aprobado": "2026-11-07"
  },
  {
-  "id": "historia-pasteur-20261211",
+  "id": "historia146-ancarola-20261211",
   "tipo": "historia",
-  "cuando": "2026-12-11T10:00:00-03:00",
+  "cuando": "2026-12-11T09:00:00-03:00",
   "imagenes": [
-   "/ig/historias/pasteur.jpg"
+   "/ig/146/historias/ancarola.jpg"
   ],
-  "aprobado": "2026-11-07"
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-futbol-20261211",
+  "tipo": "historia",
+  "cuando": "2026-12-11T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/futbol.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-tiernissima-20261211",
+  "tipo": "historia",
+  "cuando": "2026-12-11T12:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/tiernissima.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-ferreteria-20261211",
+  "tipo": "historia",
+  "cuando": "2026-12-11T15:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/ferreteria.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-merlin-20261211",
+  "tipo": "historia",
+  "cuando": "2026-12-11T18:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/merlin.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "carrusel146-hipico",
+  "tipo": "carrusel",
+  "cuando": "2026-12-11T19:00:00-03:00",
+  "imagenes": [
+   "/ig/146/notas/04-hipico/01.jpg",
+   "/ig/146/notas/04-hipico/02.jpg",
+   "/ig/146/notas/04-hipico/03.jpg"
+  ],
+  "texto": "🏇 Los mejores jinetes, en San Diego.\nConcursos transmitidos por ESPN, un Gran Premio con los mejores jinetes del país y muchos proyectos por delante.\nLeé la nota completa: link en la bio.\n#SanDiegoCountryClub #SanDiegoLaRevista #CountrySanDiego #Hipico",
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-tienta-20261211",
+  "tipo": "historia",
+  "cuando": "2026-12-11T21:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/tienta.jpg"
+  ],
+  "aprobado": "2026-12-02"
  },
  {
   "id": "hoy-sabado-20261212",
@@ -1045,13 +1444,49 @@
   "aprobado": "2026-11-07"
  },
  {
-  "id": "historia-ancarola-20261212",
+  "id": "historia146-pasteur-20261212",
   "tipo": "historia",
-  "cuando": "2026-12-12T10:00:00-03:00",
+  "cuando": "2026-12-12T09:00:00-03:00",
   "imagenes": [
-   "/ig/historias/ancarola.jpg"
+   "/ig/146/historias/pasteur.jpg"
   ],
-  "aprobado": "2026-11-07"
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-tenis-20261212",
+  "tipo": "historia",
+  "cuando": "2026-12-12T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/tenis.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-puntogolf-20261212",
+  "tipo": "historia",
+  "cuando": "2026-12-12T13:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/puntogolf.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-coldwell-20261212",
+  "tipo": "historia",
+  "cuando": "2026-12-12T17:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/coldwell.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-tienta-20261212",
+  "tipo": "historia",
+  "cuando": "2026-12-12T21:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/tienta.jpg"
+  ],
+  "aprobado": "2026-12-02"
  },
  {
   "id": "hoy-domingo-20261213",
@@ -1063,12 +1498,957 @@
   "aprobado": "2026-11-07"
  },
  {
-  "id": "historia-tubotherm-20261213",
+  "id": "historia146-tubotherm-20261213",
   "tipo": "historia",
   "cuando": "2026-12-13T10:00:00-03:00",
   "imagenes": [
-   "/ig/historias/tubotherm.jpg"
+   "/ig/146/historias/tubotherm.jpg"
   ],
-  "aprobado": "2026-11-07"
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-golf-20261213",
+  "tipo": "historia",
+  "cuando": "2026-12-13T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/golf.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-colonia-20261213",
+  "tipo": "historia",
+  "cuando": "2026-12-13T15:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/colonia.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-technicalroll-20261213",
+  "tipo": "historia",
+  "cuando": "2026-12-13T20:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/technicalroll.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-audi-20261214",
+  "tipo": "historia",
+  "cuando": "2026-12-14T09:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/audi.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-equitacion-20261214",
+  "tipo": "historia",
+  "cuando": "2026-12-14T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/equitacion.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-panalera-20261214",
+  "tipo": "historia",
+  "cuando": "2026-12-14T12:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/panalera.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-emma-20261214",
+  "tipo": "historia",
+  "cuando": "2026-12-14T15:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/emma.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-merlin-20261214",
+  "tipo": "historia",
+  "cuando": "2026-12-14T18:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/merlin.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-technicalroll-20261214",
+  "tipo": "historia",
+  "cuando": "2026-12-14T21:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/technicalroll.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-ancarola-20261215",
+  "tipo": "historia",
+  "cuando": "2026-12-15T09:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/ancarola.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-polideportivo-20261215",
+  "tipo": "historia",
+  "cuando": "2026-12-15T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/polideportivo.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-tiernissima-20261215",
+  "tipo": "historia",
+  "cuando": "2026-12-15T13:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/tiernissima.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-ferreteria-20261215",
+  "tipo": "historia",
+  "cuando": "2026-12-15T17:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/ferreteria.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "carrusel146-garden",
+  "tipo": "carrusel",
+  "cuando": "2026-12-15T19:00:00-03:00",
+  "imagenes": [
+   "/ig/146/notas/05-garden/01.jpg",
+   "/ig/146/notas/05-garden/02.jpg",
+   "/ig/146/notas/05-garden/03.jpg"
+  ],
+  "texto": "🎄🌿 Navidad en casa, con lo que da el jardín.\nRamas, piñas, frutas y las plantas que ya tenemos alcanzan para llenar la casa de espíritu navideño. Ideas simples y lindas para estas fiestas.\nLeé la nota completa: link en la bio.\n#SanDiegoCountryClub #SanDiegoLaRevista #CountrySanDiego #GardenClub #Navidad",
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-grupor-20261215",
+  "tipo": "historia",
+  "cuando": "2026-12-15T21:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/grupor.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-pasteur-20261216",
+  "tipo": "historia",
+  "cuando": "2026-12-16T09:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/pasteur.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-futbol-20261216",
+  "tipo": "historia",
+  "cuando": "2026-12-16T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/futbol.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-puntogolf-20261216",
+  "tipo": "historia",
+  "cuando": "2026-12-16T13:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/puntogolf.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-coldwell-20261216",
+  "tipo": "historia",
+  "cuando": "2026-12-16T17:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/coldwell.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-grupor-20261216",
+  "tipo": "historia",
+  "cuando": "2026-12-16T21:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/grupor.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-audi-20261217",
+  "tipo": "historia",
+  "cuando": "2026-12-17T09:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/audi.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-tenis-20261217",
+  "tipo": "historia",
+  "cuando": "2026-12-17T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/tenis.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-panalera-20261217",
+  "tipo": "historia",
+  "cuando": "2026-12-17T12:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/panalera.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-emma-20261217",
+  "tipo": "historia",
+  "cuando": "2026-12-17T15:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/emma.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-tubotherm-20261217",
+  "tipo": "historia",
+  "cuando": "2026-12-17T18:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/tubotherm.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-colonia-20261217",
+  "tipo": "historia",
+  "cuando": "2026-12-17T21:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/colonia.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-ancarola-20261218",
+  "tipo": "historia",
+  "cuando": "2026-12-18T09:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/ancarola.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-golf-20261218",
+  "tipo": "historia",
+  "cuando": "2026-12-18T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/golf.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-tiernissima-20261218",
+  "tipo": "historia",
+  "cuando": "2026-12-18T12:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/tiernissima.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-ferreteria-20261218",
+  "tipo": "historia",
+  "cuando": "2026-12-18T15:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/ferreteria.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-merlin-20261218",
+  "tipo": "historia",
+  "cuando": "2026-12-18T18:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/merlin.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "carrusel146-cena",
+  "tipo": "carrusel",
+  "cuando": "2026-12-18T19:00:00-03:00",
+  "imagenes": [
+   "/ig/146/notas/06-cena/01.jpg",
+   "/ig/146/notas/06-cena/02.jpg",
+   "/ig/146/notas/06-cena/03.jpg"
+  ],
+  "texto": "⛳🥂 Una mesa, cuatro décadas de historia.\nLa primera Cena de Campeones reunió a varias generaciones de golfistas del Club, pasando historias de generación en generación.\nLeé la nota completa: link en la bio.\n#SanDiegoCountryClub #SanDiegoLaRevista #CountrySanDiego #Golf",
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-tienta-20261218",
+  "tipo": "historia",
+  "cuando": "2026-12-18T21:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/tienta.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-pasteur-20261219",
+  "tipo": "historia",
+  "cuando": "2026-12-19T09:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/pasteur.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-equitacion-20261219",
+  "tipo": "historia",
+  "cuando": "2026-12-19T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/equitacion.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-puntogolf-20261219",
+  "tipo": "historia",
+  "cuando": "2026-12-19T13:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/puntogolf.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-coldwell-20261219",
+  "tipo": "historia",
+  "cuando": "2026-12-19T17:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/coldwell.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-tienta-20261219",
+  "tipo": "historia",
+  "cuando": "2026-12-19T21:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/tienta.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-tubotherm-20261220",
+  "tipo": "historia",
+  "cuando": "2026-12-20T10:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/tubotherm.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-polideportivo-20261220",
+  "tipo": "historia",
+  "cuando": "2026-12-20T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/polideportivo.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-colonia-20261220",
+  "tipo": "historia",
+  "cuando": "2026-12-20T15:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/colonia.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-technicalroll-20261220",
+  "tipo": "historia",
+  "cuando": "2026-12-20T20:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/technicalroll.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-audi-20261221",
+  "tipo": "historia",
+  "cuando": "2026-12-21T09:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/audi.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-futbol-20261221",
+  "tipo": "historia",
+  "cuando": "2026-12-21T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/futbol.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-panalera-20261221",
+  "tipo": "historia",
+  "cuando": "2026-12-21T12:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/panalera.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-emma-20261221",
+  "tipo": "historia",
+  "cuando": "2026-12-21T15:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/emma.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-merlin-20261221",
+  "tipo": "historia",
+  "cuando": "2026-12-21T18:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/merlin.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-technicalroll-20261221",
+  "tipo": "historia",
+  "cuando": "2026-12-21T21:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/technicalroll.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-ancarola-20261222",
+  "tipo": "historia",
+  "cuando": "2026-12-22T09:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/ancarola.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-tenis-20261222",
+  "tipo": "historia",
+  "cuando": "2026-12-22T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/tenis.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-tiernissima-20261222",
+  "tipo": "historia",
+  "cuando": "2026-12-22T13:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/tiernissima.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-ferreteria-20261222",
+  "tipo": "historia",
+  "cuando": "2026-12-22T17:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/ferreteria.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "carrusel146-basquet",
+  "tipo": "carrusel",
+  "cuando": "2026-12-22T19:00:00-03:00",
+  "imagenes": [
+   "/ig/146/notas/07-basquet/01.jpg",
+   "/ig/146/notas/07-basquet/02.jpg",
+   "/ig/146/notas/07-basquet/03.jpg"
+  ],
+  "texto": "🏀 Veinte años de básquet, entre amigos.\nEmpezó con unos piques entre socios y hoy San Diego llegó a tener tres equipos en la liga.\nLeé la nota completa: link en la bio.\n#SanDiegoCountryClub #SanDiegoLaRevista #CountrySanDiego #Basquet",
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-grupor-20261222",
+  "tipo": "historia",
+  "cuando": "2026-12-22T21:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/grupor.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-pasteur-20261223",
+  "tipo": "historia",
+  "cuando": "2026-12-23T09:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/pasteur.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-golf-20261223",
+  "tipo": "historia",
+  "cuando": "2026-12-23T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/golf.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-puntogolf-20261223",
+  "tipo": "historia",
+  "cuando": "2026-12-23T13:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/puntogolf.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-coldwell-20261223",
+  "tipo": "historia",
+  "cuando": "2026-12-23T17:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/coldwell.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-grupor-20261223",
+  "tipo": "historia",
+  "cuando": "2026-12-23T21:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/grupor.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-audi-20261224",
+  "tipo": "historia",
+  "cuando": "2026-12-24T09:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/audi.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-equitacion-20261224",
+  "tipo": "historia",
+  "cuando": "2026-12-24T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/equitacion.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-panalera-20261224",
+  "tipo": "historia",
+  "cuando": "2026-12-24T12:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/panalera.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-emma-20261224",
+  "tipo": "historia",
+  "cuando": "2026-12-24T15:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/emma.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-tubotherm-20261224",
+  "tipo": "historia",
+  "cuando": "2026-12-24T18:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/tubotherm.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "carrusel146-editorial",
+  "tipo": "carrusel",
+  "cuando": "2026-12-24T19:00:00-03:00",
+  "imagenes": [
+   "/ig/146/notas/08-editorial/01.jpg",
+   "/ig/146/notas/08-editorial/02.jpg",
+   "/ig/146/notas/08-editorial/03.jpg"
+  ],
+  "texto": "🎄✨ Gracias por un año más juntos.\nA toda la comunidad de San Diego, muy felices fiestas y un muy buen año nuevo. Ya son 12 años juntos, y eso nos llena de orgullo y de ganas de seguir.\nMaría Victoria Gazzo · Directora editorial\n#SanDiegoCountryClub #SanDiegoLaRevista #CountrySanDiego #FelicesFiestas",
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-colonia-20261224",
+  "tipo": "historia",
+  "cuando": "2026-12-24T21:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/colonia.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-ancarola-20261225",
+  "tipo": "historia",
+  "cuando": "2026-12-25T09:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/ancarola.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-polideportivo-20261225",
+  "tipo": "historia",
+  "cuando": "2026-12-25T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/polideportivo.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-tiernissima-20261225",
+  "tipo": "historia",
+  "cuando": "2026-12-25T12:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/tiernissima.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-ferreteria-20261225",
+  "tipo": "historia",
+  "cuando": "2026-12-25T15:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/ferreteria.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-merlin-20261225",
+  "tipo": "historia",
+  "cuando": "2026-12-25T18:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/merlin.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-tienta-20261225",
+  "tipo": "historia",
+  "cuando": "2026-12-25T21:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/tienta.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-pasteur-20261226",
+  "tipo": "historia",
+  "cuando": "2026-12-26T09:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/pasteur.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-futbol-20261226",
+  "tipo": "historia",
+  "cuando": "2026-12-26T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/futbol.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-puntogolf-20261226",
+  "tipo": "historia",
+  "cuando": "2026-12-26T13:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/puntogolf.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-coldwell-20261226",
+  "tipo": "historia",
+  "cuando": "2026-12-26T17:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/coldwell.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-tienta-20261226",
+  "tipo": "historia",
+  "cuando": "2026-12-26T21:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/tienta.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-tubotherm-20261227",
+  "tipo": "historia",
+  "cuando": "2026-12-27T10:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/tubotherm.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-tenis-20261227",
+  "tipo": "historia",
+  "cuando": "2026-12-27T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/tenis.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-colonia-20261227",
+  "tipo": "historia",
+  "cuando": "2026-12-27T15:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/colonia.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-technicalroll-20261227",
+  "tipo": "historia",
+  "cuando": "2026-12-27T20:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/technicalroll.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-audi-20261228",
+  "tipo": "historia",
+  "cuando": "2026-12-28T09:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/audi.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-golf-20261228",
+  "tipo": "historia",
+  "cuando": "2026-12-28T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/golf.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-panalera-20261228",
+  "tipo": "historia",
+  "cuando": "2026-12-28T12:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/panalera.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-emma-20261228",
+  "tipo": "historia",
+  "cuando": "2026-12-28T15:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/emma.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-merlin-20261228",
+  "tipo": "historia",
+  "cuando": "2026-12-28T18:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/merlin.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-technicalroll-20261228",
+  "tipo": "historia",
+  "cuando": "2026-12-28T21:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/technicalroll.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-ancarola-20261229",
+  "tipo": "historia",
+  "cuando": "2026-12-29T10:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/ancarola.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-equitacion-20261229",
+  "tipo": "historia",
+  "cuando": "2026-12-29T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/equitacion.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-tiernissima-20261229",
+  "tipo": "historia",
+  "cuando": "2026-12-29T15:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/tiernissima.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "carrusel146-padel",
+  "tipo": "carrusel",
+  "cuando": "2026-12-29T19:00:00-03:00",
+  "imagenes": [
+   "/ig/146/notas/09-padel/01.jpg",
+   "/ig/146/notas/09-padel/02.jpg",
+   "/ig/146/notas/09-padel/03.jpg"
+  ],
+  "texto": "🎾 Una clase con una campeona del mundo.\nLili Patrón, pionera del pádel femenino argentino, llegó a San Diego con una clase temática para las jugadoras del Club.\nLeé la nota completa: link en la bio.\n#SanDiegoCountryClub #SanDiegoLaRevista #CountrySanDiego #Padel",
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-ferreteria-20261229",
+  "tipo": "historia",
+  "cuando": "2026-12-29T20:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/ferreteria.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-pasteur-20261230",
+  "tipo": "historia",
+  "cuando": "2026-12-30T10:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/pasteur.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-polideportivo-20261230",
+  "tipo": "historia",
+  "cuando": "2026-12-30T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/polideportivo.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-puntogolf-20261230",
+  "tipo": "historia",
+  "cuando": "2026-12-30T15:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/puntogolf.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-coldwell-20261230",
+  "tipo": "historia",
+  "cuando": "2026-12-30T20:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/coldwell.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-audi-20261231",
+  "tipo": "historia",
+  "cuando": "2026-12-31T09:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/audi.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "qr-house-futbol-20261231",
+  "tipo": "historia",
+  "cuando": "2026-12-31T10:30:00-03:00",
+  "imagenes": [
+   "/ig/146/qr/futbol.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-panalera-20261231",
+  "tipo": "historia",
+  "cuando": "2026-12-31T12:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/panalera.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-emma-20261231",
+  "tipo": "historia",
+  "cuando": "2026-12-31T15:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/emma.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-tubotherm-20261231",
+  "tipo": "historia",
+  "cuando": "2026-12-31T18:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/tubotherm.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "carrusel146-escuelas",
+  "tipo": "carrusel",
+  "cuando": "2026-12-31T19:00:00-03:00",
+  "imagenes": [
+   "/ig/146/notas/10-escuelas/01.jpg",
+   "/ig/146/notas/10-escuelas/02.jpg",
+   "/ig/146/notas/10-escuelas/03.jpg"
+  ],
+  "texto": "🎾🥇 Pádel, amigos y medallas para todos.\nLas escuelas de pádel de San Diego y San Patricio se juntaron en nuestras canchas para una jornada de partidos y risas.\n¡Feliz año nuevo! 🥂 Link en la bio.\n#SanDiegoCountryClub #SanDiegoLaRevista #CountrySanDiego #Padel",
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-colonia-20261231",
+  "tipo": "historia",
+  "cuando": "2026-12-31T21:00:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/colonia.jpg"
+  ],
+  "aprobado": "2026-12-02"
  }
 ]

@@ -1,5 +1,822 @@
 [
  {
+  "issue_number": 146,
+  "title": "San Diego La Revista · Edición n° 146",
+  "published_at": "2026-12-02T20:30:00.000Z",
+  "cover_url": "/ed/sd/146/tapa.jpg",
+  "pdf_url": "/ed/sd/146/San-Diego-La-Revista-146.pdf",
+  "page_count": 74,
+  "page_images_json": {
+   "links": {
+    "2": [
+     {
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "url": "https://www.dework.com.ar/ir/audi-buenos-aires",
+      "title": "Audi Buenos Aires"
+     }
+    ],
+    "3": [
+     {
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "url": "https://www.dework.com.ar/ir/ancarola-racca",
+      "title": "Ancarola & Racca"
+     }
+    ],
+    "5": [
+     {
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "url": "https://www.dework.com.ar/ir/luis-pasteur",
+      "title": "Luis Pasteur"
+     }
+    ],
+    "28": [
+     {
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 0.5,
+      "url": "https://www.dework.com.ar/ir/tiernisima",
+      "title": "Tiernísima"
+     },
+     {
+      "x": 0,
+      "y": 0.5,
+      "w": 1,
+      "h": 0.5,
+      "url": "https://www.dework.com.ar/ir/panalera-san-diego",
+      "title": "Pañalera San Diego"
+     }
+    ],
+    "39": [
+     {
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 0.5,
+      "url": "https://www.dework.com.ar/ir/punto-golf-shop",
+      "title": "Punto Golf Shop"
+     },
+     {
+      "x": 0,
+      "y": 0.5,
+      "w": 1,
+      "h": 0.5,
+      "url": "https://www.dework.com.ar/ir/ferreteria-cerrajeria-san-diego",
+      "title": "Ferretería & Cerrajería San Diego"
+     }
+    ],
+    "62": [
+     {
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 0.5,
+      "url": "https://www.dework.com.ar/ir/centro-de-estetica-graciela-merlin",
+      "title": "Centro de Estética Graciela Merlín"
+     },
+     {
+      "x": 0,
+      "y": 0.5,
+      "w": 1,
+      "h": 0.5,
+      "url": "https://www.dework.com.ar/ir/technical-roll",
+      "title": "Technical Roll"
+     }
+    ],
+    "63": [
+     {
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "url": "https://www.dework.com.ar/ir/tubotherm-grupo-dema",
+      "title": "Tubotherm · Grupo Dema"
+     }
+    ],
+    "64": [
+     {
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "url": "https://www.dework.com.ar/ir/grupo-r",
+      "title": "Grupo R"
+     }
+    ],
+    "65": [
+     {
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "url": "https://www.dework.com.ar/ir/tienta-helados",
+      "title": "Tienta Helados"
+     }
+    ],
+    "66": [
+     {
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "url": "https://www.dework.com.ar/ir/emma-pierangeli",
+      "title": "Emma Pierangeli"
+     }
+    ],
+    "67": [
+     {
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "url": "https://www.dework.com.ar/ir/coldwell-banker-wings",
+      "title": "Coldwell Banker Wings"
+     }
+    ],
+    "74": [
+     {
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "url": "https://www.dework.com.ar/ir/audi-buenos-aires",
+      "title": "Audi Buenos Aires"
+     }
+    ],
+    "4": [
+     {
+      "x": 0.0836,
+      "y": 0.2005,
+      "w": 0.8364,
+      "h": 0.063,
+      "page": 6,
+      "title": "Gracias por un año más juntos"
+     },
+     {
+      "x": 0.0836,
+      "y": 0.2686,
+      "w": 0.8364,
+      "h": 0.063,
+      "page": 8,
+      "title": "Maxi campeón"
+     },
+     {
+      "x": 0.0836,
+      "y": 0.3368,
+      "w": 0.8364,
+      "h": 0.063,
+      "page": 16,
+      "title": "Los mejores jinetes en San Diego"
+     },
+     {
+      "x": 0.0836,
+      "y": 0.4049,
+      "w": 0.8364,
+      "h": 0.063,
+      "page": 24,
+      "title": "San Diego, en las grandes ligas del polo"
+     },
+     {
+      "x": 0.0836,
+      "y": 0.473,
+      "w": 0.8364,
+      "h": 0.063,
+      "page": 29,
+      "title": "Una mesa, cuatro décadas de historia"
+     },
+     {
+      "x": 0.0836,
+      "y": 0.5411,
+      "w": 0.8364,
+      "h": 0.063,
+      "page": 40,
+      "title": "Veinte años de básquet, entre amigos"
+     },
+     {
+      "x": 0.0836,
+      "y": 0.6093,
+      "w": 0.8364,
+      "h": 0.063,
+      "page": 50,
+      "title": "Una clase con una campeona del mundo"
+     },
+     {
+      "x": 0.0836,
+      "y": 0.6774,
+      "w": 0.8364,
+      "h": 0.063,
+      "page": 54,
+      "title": "Pádel, amigos y medallas para todos"
+     },
+     {
+      "x": 0.0836,
+      "y": 0.7455,
+      "w": 0.8364,
+      "h": 0.063,
+      "page": 58,
+      "title": "Navidad en casa, con lo que da el jardín"
+     },
+     {
+      "x": 0.0836,
+      "y": 0.8136,
+      "w": 0.8364,
+      "h": 0.063,
+      "page": 68,
+      "title": "Plano del Club"
+     },
+     {
+      "x": 0.0836,
+      "y": 0.8817,
+      "w": 0.8364,
+      "h": 0.063,
+      "page": 70,
+      "title": "Servicios recomendados"
+     }
+    ]
+   },
+   "notas": [
+    {
+     "id": "editorial",
+     "foto": "/ed/sd/146/notas/editorial.webp",
+     "fotoPos": "center 50%",
+     "desde": 6,
+     "hasta": 7,
+     "seccion": "Editorial · Fin de año",
+     "titulo": "Gracias por un año más",
+     "tituloCursiva": "juntos",
+     "bajada": "San Diego La Revista despide el año agradeciendo a toda la comunidad y deseándoles muy felices fiestas. Ya son 12 años juntos.",
+     "cuerpo": [
+      "Llega diciembre y, con él, el momento de frenar un poco, mirar hacia atrás y agradecer. Este año, San Diego La Revista volvió a llegar a cada casa del Club para contar lo que pasa en nuestra comunidad: los campeonatos y los festejos, las cenas que reúnen a varias generaciones, los jardines que florecen y las historias de los socios que hacen que San Diego sea mucho más que un lugar para vivir.",
+      "Nada de esto sería posible sin ustedes. Gracias a cada socio que nos abrió la puerta de su casa y nos contó su historia, a la Comisión Directiva y a las comisiones deportivas por acompañarnos, a quienes nos mandaron fotos y recuerdos, y a los comercios y anunciantes que nos eligen edición tras edición.",
+      "A toda la comunidad de San Diego le deseamos muy felices fiestas, que las disfruten en familia y con amigos, y un muy buen año nuevo. Que el año que empieza nos encuentre como siempre: compartiendo, celebrando y escribiendo juntos muchas páginas más.",
+      "¡Felices fiestas y por muchos años más juntos! 🎄"
+     ]
+    },
+    {
+     "id": "maxi",
+     "foto": "/ed/sd/146/notas/maxi.webp",
+     "fotoPos": "center 60%",
+     "desde": 8,
+     "hasta": 15,
+     "seccion": "Fútbol · Mayores Maxi",
+     "titulo": "Maxi campeón:",
+     "tituloCursiva": "un equipo, una familia",
+     "bajada": "La valla menos vencida, el ataque más goleador y el título asegurado una fecha antes del final. Mayores Maxi de San Diego se consagró campeón del Clausura 2026 de la Liga Intercountry, y acá lo cuentan sus protagonistas: el plantel, el DT Pablo Molgatini y Nico Cadelago, la figura.",
+     "cuerpo": [
+      "Hay campeonatos que se ganan en la cancha y otros que se empiezan a ganar mucho antes, en el entrenamiento de los miércoles, en el asado de después y en un grupo que decide tirar para el mismo lado. El de la categoría Maxi de San Diego, que reúne a jugadores de 48 a 54 años, tuvo de todo eso.",
+      {
+       "h": "La palabra del plantel"
+      },
+      {
+       "h": "¿Cuánto hace que juegan en San Diego?"
+      },
+      "En esta categoría, los más viejos hace cinco años, y los que se fueron sumando, entre uno y dos años. Pero la gran mayoría hace más de diez años que jugamos en la liga Intercountry.",
+      {
+       "h": "¿Cómo se formó el equipo?"
+      },
+      "El equipo se va armando por edades, ya que de esa forma lo organiza la liga. Nosotros participamos en la categoría Maxi, que va de los 48 a los 54 años.",
+      {
+       "h": "¿Cómo describirían este campeonato en tres palabras?"
+      },
+      "Fuimos los mejores.",
+      {
+       "h": "¿En qué momento sintieron que el título era de ustedes?"
+      },
+      "Después de la décima fecha. Nosotros ganamos nuestro partido 3 a 0, y el resto de los que nos seguían perdieron o empataron. Ahí sacamos una distancia importante en puntos.",
+      {
+       "h": "¿El mejor partido del torneo y el que más los hizo sufrir?"
+      },
+      "El mejor partido fue contra Ayres del Pilar, que venía de salir campeón en el Apertura, y le pudimos ganar 6 a 1 en su cancha. Creo que desde que están en la categoría nunca habían sufrido una derrota de esta forma.",
+      "El que más nos hizo sufrir fue en la fecha 12, contra Las Lajas: ganamos 3 a 2 y salimos campeones una fecha antes.",
+      {
+       "h": "Les hicieron solo 7 goles, la valla menos vencida del torneo. ¿Cuál es el secreto?"
+      },
+      "Encontramos un equilibrio desde el arco hasta la parte media, y pudimos sostener el cero en 8 de los 12 partidos.",
+      {
+       "h": "¿Qué tiene este grupo que no tienen otros equipos?"
+      },
+      "Este grupo, a diferencia del resto, tiene la unión. Nos pudimos hermanar muy bien los que estaban con los que se fueron sumando, y eso es lo que marca la diferencia con el resto. Por eso considero que es uno de los mejores grupos: arrancamos el torneo 26 y terminamos con la misma cantidad de gente en la última fecha.",
+      {
+       "h": "¿Hay alguna cábala que se pueda contar?"
+      },
+      "La cábala era comer asado después de cada victoria. Por suerte fueron varios los asados entre semana, ya que ganamos varios partidos.",
+      {
+       "h": "¿Qué rol cumple cada uno, dentro de la cancha y en el vestuario?"
+      },
+      "Dentro de la cancha soy uno más de los que integramos el plantel, y fuera de la cancha soy uno de los que motiva para juntarnos a entrenar entre semana y a quedarnos a cenar la gran mayoría.",
+      {
+       "h": "¿Cómo hacen para sostener el nivel entre el trabajo, la familia y los partidos?"
+      },
+      "Es muy amateur. Por más que el entrenamiento de los miércoles es sagrado, tratamos de tomarlo de la mejor manera, ya que nos sirve para poder armar los partidos que te van viniendo. Muchos chicos que vienen de Capital se lo tomaron muy en serio y venían todas las semanas.",
+      {
+       "h": "¿Cuál es su mayor anhelo como equipo campeón?"
+      },
+      "Lograr esto como grupo, salir campeones, te obliga a que en 2027 tratemos de repetir lo conseguido este año.",
+      {
+       "h": "Nico Cadelago, la figura"
+      },
+      "En la cancha apareció una bandera celeste y blanca con una leyenda que lo decía todo: “Cadelago +10”.",
+      {
+       "h": "¡Te hicieron una bandera! ¿Qué sentiste cuando la viste?"
+      },
+      "Lo primero que sentí fue vergüenza, pero inmediatamente cambié esa vergüenza por agradecimiento y felicidad, ya que claramente no hay que tomar ese acto como un halago a mi juego, sino como una forma de demostrar cariño y confianza.",
+      {
+       "h": "¿Tu mejor partido y el gol o la jugada que más gritaste?"
+      },
+      "La verdad, no sé diferenciar si un partido fue el mejor o no. Creo cien por ciento que uno puede tener buenos o malos partidos, pero siempre enfocado en hacer lo que al equipo le convenga. El gol que más grité fue el de Mati Faerman contra Las Lajas, que nos dio el campeonato, ¡sin dudas!",
+      {
+       "h": "¿Dónde va a quedar colgada la bandera?"
+      },
+      "¡La bandera se la quedó el autor! Esperando para ser reescrita con otro nombre el año que viene.",
+      {
+       "h": "Pablo Molgatini, el DT"
+      },
+      {
+       "h": "33 puntos sobre 36 posibles: ¿te imaginabas una campaña así?"
+      },
+      "Uno, como entrenador, confía plenamente en su grupo, pero esta campaña supera cualquier expectativa, sobre todo viendo que la categoría es muy competitiva. Terminar siendo el equipo más goleador y la valla menos vencida, además de sumar esa cantidad de puntos sobre los jugados, habla claramente de una campaña brillante. Y hay que destacar los cinco puntos de diferencia en el Clausura sobre el segundo.",
+      {
+       "h": "¿Cómo se maneja un plantel de 26 jugadores, donde todos quieren jugar?"
+      },
+      "Sin lugar a dudas es complejo manejar ese punto, pero realmente este grupo me facilitó la tarea y pude manejar ese tema sin ningún tipo de problema. Destaco sobremanera al grupo por sobre el equipo, ya que ese fue el gran motor para lograr el campeonato.",
+      {
+       "h": "¿Cuál fue la charla técnica más importante del torneo?"
+      },
+      "Cada una de las charlas fue importante, pero lo importante fue que, con el transcurrir de las fechas, el equipo mantuvo un orden y un equilibrio perfectos, entendiendo todos la función que debían cumplir dentro del campo. Ese detalle creo que fue fundamental para este logro.",
+      {
+       "h": "¿Qué jugador te sorprendió?"
+      },
+      "Si debo destacar, lo haría resaltando al equipo, ya que cada uno en su puesto mantuvo un nivel parejo, aun con los recambios. Si hay que destacar desde lo táctico, fundamentales fueron los arqueros, los defensores, los volantes y los delanteros.",
+      {
+       "h": "¿Qué sigue para el equipo en Primera “A”?"
+      },
+      "Por supuesto que la próxima temporada será nuevamente una categoría muy exigente, ya que los equipos ascendidos son muy buenos y los que permanecen también lo son. Así que será un año muy competitivo.",
+      {
+       "h": "El tercer tiempo"
+      },
+      "Y como todo campeonato que se precie, este también se festejó como corresponde: con los jugadores, sus parejas y una noche larga de brindis, gorros de colores y cotillón.",
+      "Un equipo, una familia, un solo objetivo. Y en 2027, a Primera “A”."
+     ]
+    },
+    {
+     "id": "hipico",
+     "foto": "/ed/sd/146/notas/hipico.webp",
+     "fotoPos": "center 70%",
+     "desde": 16,
+     "hasta": 23,
+     "seccion": "Hípico",
+     "titulo": "Los mejores jinetes",
+     "tituloCursiva": "en San Diego",
+     "bajada": "Concursos transmitidos por ESPN, un Gran Premio con los mejores jinetes del país y una lista de proyectos que sueña en grande: el Hípico se consolida como una de las grandes vidrieras de San Diego.",
+     "cuerpo": [
+      "Hay deportes que se viven puertas adentro y otros que ponen a San Diego en el mapa. La equitación es uno de ellos. Como explica Esteban Bariqua, presidente de la Comisión de Hípico, lo que la distingue es que a nuestros concursos llegan los mejores jinetes y amazonas de la Argentina.",
+      "Para entender lo que significa, Esteban propone una comparación: sería como si a un torneo de golf del Club vinieran los mejores golfistas del país, o como si en la cancha de fútbol jugaran Messi, Paredes y Almada. Eso pasa en el Hípico: deportistas que representan a la Argentina en Juegos Olímpicos, Copas del Mundo y Sudamericanos compiten en nuestras pistas.",
+      {
+       "h": "Una comisión con el caballo en marcha"
+      },
+      "La Comisión de Hípico está presidida por Esteban Bariqua, con Federico Domínguez como vicepresidente y Micaela López Olivera y Julieta Severo Schettino como vocales.",
+      {
+       "h": "Concursos de primer nivel"
+      },
+      "Los concursos se gestionan directamente entre la Comisión, el Club y la Federación Ecuestre Argentina, que cada año otorga una cantidad de fechas. Ese cupo no es fijo: cuanto mejor es la organización, más puede crecer.",
+      "Para las últimas ediciones, San Diego sumó a un organizador externo, Polo Jumping Tour, que se ocupa de las inscripciones, los cobros y los pagos a proveedores, y cuida cada detalle deportivo y estético. En 2026 el Club recibió dos concursos: el CICO “B”, del 22 al 24 de mayo, y el CICO “A”, del 30 de octubre al 1 de noviembre, que cerró con el Gran Premio Polo Jumping Tour sobre 1,35/1,40 metros. El resultado está a la vista: ese último concurso lo transmitió ESPN. Para la próxima temporada, la Comisión ya piensa pedir más fechas.",
+      {
+       "h": "Los ganadores del Gran Premio"
+      },
+      "El domingo 1 de noviembre, el Gran Premio Polo Jumping Tour cerró el concurso. Nueve binomios llegaron a la clasificación final:",
+      "También hubo podios en las otras pruebas del fin de semana. El equipo de Hípico Las Morenas, por ejemplo, festejó el sábado el 3.° puesto de Mariel Quintana con Carpe Diem II en 1,10 m y el 2.° de Julieta Fazzioli con Abra Pampa Patch en 1,20 m, y el domingo, el 1.° puesto de Sofía Sgallari con Henry Jota Ciena en 0,80 m.",
+      "Y hay un beneficio para todos: un hípico de alta competencia le suma prestigio al country y, con él, valor a cada una de nuestras propiedades.",
+      {
+       "h": "Lo que viene"
+      },
+      "La Comisión tiene una larga lista de proyectos para el mediano y el largo plazo:",
+      "Pistas de pasto: · mejorar el suelo de la pista dos y de las antepistas de la pista dos y del cubierto, con máquinas y arenas especiales, para que el césped resista las lluvias.",
+      "Concursos de noche: · iluminar la pista uno de pasto.",
+      "Pista de arena: · mejorar la iluminación y el riego de la pista que da al house, y llevarla a medidas internacionales.",
+      "El gran sueño: · ampliar el cubierto a dimensiones de concurso, para que la lluvia no obligue a suspender una fecha.",
+      "Más baños: · desde la pista de arena hasta el house hay unos 400 metros. La idea es sumar baños fijos en distintos puntos, como los de la cancha de golf, y dejar atrás los químicos en los días de torneo.",
+      "Mejoras estéticas: · muchas, que podrían llegar de la mano de sponsors gracias a la vidriera de los concursos televisados.",
+      {
+       "h": "La escuelita"
+      },
+      "Para quienes quieren dar sus primeros pasos a caballo, el Hípico tiene su escuelita, a cargo de Indira Centro Ecuestre, que funciona dentro de los horarios del Hípico.",
+      "Completar: nombre de la escuelita, días y horarios, desde qué edad se puede empezar y contacto.",
+      "Nos vemos en la pista."
+     ]
+    },
+    {
+     "id": "polo",
+     "foto": "/ed/sd/146/notas/polo.webp",
+     "fotoPos": "center 35%",
+     "desde": 24,
+     "hasta": 27,
+     "seccion": "Polo",
+     "titulo": "San Diego,",
+     "tituloCursiva": "en las grandes ligas del polo",
+     "bajada": "Con una alineación de 24 goles, San Diego Lüsqtoff se ganó su lugar en la Copa Cámara de Diputados. Y la Copa Desafío San Diego se vivió como se viven las cosas en el Club: con polo, premios y asado entre amigos.",
+     "cuerpo": [
+      "Hay temporadas en las que todo empieza a encajar, y la del polo de San Diego es una de ellas. El equipo, respaldado por Lüsqtoff, selló una actuación consagratoria con un triunfo clave que le aseguró el pasaje a la Copa Cámara de Diputados.",
+      "Con una sólida alineación de 24 goles, el conjunto ratificó su gran nivel competitivo a lo largo de toda la clasificación.",
+      {
+       "h": "El equipo"
+      },
+      "6 goles · Juan Eduardo Harriott (h)",
+      "6 goles · Marcos Harriott",
+      "6 goles · Felipe Bargallo",
+      "6 goles · Manuel Fernández Llorente",
+      {
+       "h": "Los torneos de San Diego"
+      },
+      "El polo de San Diego compite en varios frentes a lo largo de la temporada, y en cada uno deja su marca.",
+      {
+       "h": "La Copa Desafío San Diego"
+      },
+      "El torneo de casa tuvo de todo: buen polo, entrega de premios frente al cartel del Club, el asado a la leña y las familias disfrutando del día a la sombra de los árboles.",
+      {
+       "h": "Charla con el mejor del mundo"
+      },
+      "Y hubo un encuentro especial: Emiliano Recupero, presidente del polo de San Diego, compartió un momento con Adolfo Cambiaso, el mejor jugador de polo del mundo, y asegura que le contó al crack sobre el gran momento que vive San Diego.",
+      "San Diego juega en las grandes ligas. Y se nota."
+     ]
+    },
+    {
+     "id": "cena",
+     "foto": "/ed/sd/146/notas/cena.webp",
+     "fotoPos": "center 40%",
+     "desde": 29,
+     "hasta": 38,
+     "seccion": "Golf",
+     "titulo": "Una mesa,",
+     "tituloCursiva": "cuatro décadas de historia",
+     "bajada": "El sábado 21 de noviembre se llevó a cabo la primera edición de la Cena de Campeones, una noche pensada para pasar historias de generación en generación, que nació con vocación de tradición.",
+     "cuerpo": [
+      "Desde 1990, el Campeonato del Club consagró a los mejores jugadores de cada época. Cada uno dejó su nombre en la historia del golf de San Diego, pero nunca habían compartido una misma mesa. Desde la Comisión de Golf nos propusimos cambiar eso, y así nació la Cena de Campeones: un encuentro para reunir a los campeones del club, escuchar sus historias y hacer que pasen de una generación a la siguiente, en una tradición que queremos que dure en el tiempo.",
+      "Por ser la primera, esta edición tuvo además un sentido especial. Quisimos sentar en la misma mesa a quienes construyeron la cancha que hizo posibles esos títulos: el staff, los expresidentes de la Comisión y el Directorio.",
+      {
+       "h": "Una noche pensada en cada detalle"
+      },
+      "La convocatoria fue completa. A partir de las 20 h, los invitados se fueron encontrando en el Club House de Golf, entre vinos, quesos y música de jazz, rodeados de fotos, libros y objetos que recorren la historia del club. Fue el momento de los reencuentros: campeones de distintas épocas que hacía años no se veían, y otros que se conocían solo por los nombres grabados en los trofeos.",
+      "Tras unas breves palabras de bienvenida, llegó el momento central: el ingreso de honor. La mesa principal estaba preparada con un lugar para cada invitado, y cada uno ingresó al ser nombrado, entre aplausos. Primero, el Directorio. Luego, los expresidentes de la Comisión de Golf, la Comisión y el staff. Por último, las campeonas y los campeones, de menor a mayor cantidad de títulos.",
+      "Cerraron el ingreso los campeones actuales, Delfina Plo Ardohain, bicampeona tras su título de 2025, y Matías Zazzali, que recibieron la copa y compartieron sus primeras palabras como campeones. Para Matías, la noche tuvo un condimento extra: coincidió con su cumpleaños, y la mesa entera lo celebró en el postre.",
+      {
+       "h": "Historias que pasan de mano en mano"
+      },
+      "Ya en la sobremesa, Norberto Peluso, el capitán más antiguo de la cancha, compartió recuerdos de los primeros años. Luego tomó la palabra Irma Peralta, la campeona más antigua del club, ganadora en 1990, 1992, 1994 y 2000.",
+      "Lo que vino después no estaba en el programa, y fue lo mejor de la noche. La palabra empezó a pasar de uno en uno. Cada invitado contó su historia: una final de campeonato, una anécdota inolvidable, un compañero de juego, la cancha de otra época. Mientras uno hablaba, todos escuchaban, se reían y sumaban sus propios recuerdos. Sin buscarlo, se dio exactamente lo que la cena se había propuesto: que las historias del club circularan entre generaciones.",
+      {
+       "h": "Una bandera para el recuerdo"
+      },
+      "Antes del cierre, todos los presentes firmaron la bandera conmemorativa de esta primera edición, que quedará en el club como testimonio de la noche. La foto oficial, con la copa y la bandera, y un brindis final pusieron punto final a un encuentro que superó todas las expectativas.",
+      {
+       "h": "Lo que viene"
+      },
+      "La Cena de Campeones nació para quedarse. El deseo de toda la Comisión es que se repita cada año, que cada nuevo campeón tenga su lugar en esta mesa y que cada edición sume nuevas historias a las anteriores. Porque, como dice el lema de la noche: más que un club, una historia compartida.",
+      {
+       "h": "Algo más grande que cada uno"
+      },
+      "Hay noches que se explican con un programa, y hay noches que solo se pueden contar con lo que se sintió. Esta fue de las segundas.",
+      "Mientras la palabra pasaba de mano en mano, entendí que no estábamos solamente recordando campeonatos. Estábamos devolviéndole su lugar a cada persona que, durante años, le dio lo mejor de sí a esta cancha. Algunos siguen viniendo todos los días; otros hace tiempo que no pisan el club. Pero cuando se sentaron a esa mesa, quedó claro que una parte de su corazón nunca se fue de San Diego.",
+      "Esa noche se respiró respeto: por los que estuvieron antes, por los que ganaron y por los que trabajaron en silencio para que otros pudieran ganar. Se respiró historia, en cada anécdota y en cada risa compartida. Y se respiró honor: el de saberse parte de algo que nos trasciende.",
+      "Me fui con una certeza. Hay mucha gente esperando que San Diego esté unido, que necesita sentir que pertenece y que quiere empujar, junta, por algo más grande que cada uno. La Cena de Campeones fue apenas un primer paso en esa dirección. Pero fue un paso firme, y lo dimos entre todos.",
+      "Ojalá que dentro de muchos años alguien despliegue esa bandera firmada y sepa que una noche de noviembre de 2026 empezamos a escribir, juntos, uno de los capítulos más lindos de nuestra historia: el de una comunidad que eligió volver a encontrarse.",
+      "Quiero agradecer a todos los que participaron, a mis compañeros de la Comisión de Golf y a quienes hicieron posible esta primera edición. Nos vemos en la próxima.",
+      "Gonzalo Losa · Presidente de la Comisión de Golf, San Diego Country Club"
+     ]
+    },
+    {
+     "id": "basquet",
+     "foto": "/ed/sd/146/notas/basquet.webp",
+     "fotoPos": "center 40%",
+     "desde": 40,
+     "hasta": 49,
+     "seccion": "Básquet",
+     "titulo": "Veinte años de básquet,",
+     "tituloCursiva": "entre amigos",
+     "bajada": "Empezó con unos piques entre socios y hoy San Diego llegó a tener tres equipos en la liga. Rauli Rodríguez, que estuvo desde el primer día, cuenta cómo creció el básquet en el Poli y por qué, para él, siempre fue sinónimo de amistad.",
+     "cuerpo": [
+      "No me acuerdo exactamente de la primera vez que piqué una pelota en el Poli, pero sí sé que venía de varios años sin jugar. San Diego me devolvió las ganas y me reencontró con mi gran pasión: el básquet. Desde ese día no dejé nunca más.",
+      "Nuestros comienzos coincidieron con el nacimiento de la Generación Dorada. El entusiasmo de esa época, sumado al grupo humano que se formó en San Diego, hizo que cada vez más socios se acercaran a la cancha. Ese espíritu de grupo sigue intacto.",
+      {
+       "h": "El primer cuadrangular"
+      },
+      "Al principio era pura recreación: partidos entre socios. Pero de a poco aparecieron las ganas de competir. En 2005 jugamos un amistoso contra Banco Provincia, en su playón, y ese mismo año organizamos en San Diego un cuadrangular que arrancó el 21 de agosto.",
+      "Estos fueron los cuatro equipos y sus jugadores:",
+      {
+       "h": "De la Intercountry a tres equipos"
+      },
+      "Después llegó la liga Intercountry, con equipos de la zona como Banco Provincia, Miraflores, Campos de Álvarez y Golfers. Era para mayores de 35, aunque admitía algunas excepciones. Yo todavía no llegaba a esa edad, así que durante varios años jugué como una de ellas. Con el tiempo la liga se puso más competitiva y se sumaron equipos de otros clubes y countries.",
+      "Fueron años de muchos encuentros lindos, pero lo mejor era ver cómo crecía el básquet en San Diego. Primero estaban el Blanco y el Verde. Después se sumaron tantos chicos que entre todos armamos un tercer equipo, el Rosa. Así llegamos a tener tres equipos del Club compitiendo en la liga.",
+      {
+       "h": "Un grupo para toda la vida"
+      },
+      "Siempre traté de invitar a jugar a todo el que tuviera ganas, sobre todo a los más jóvenes. Para mí era importante que se sintieran parte del básquet de San Diego. Con muchos de esos chicos sigo en contacto; algunos ya formaron su propia familia, y me alegra mucho mantener ese vínculo.",
+      "Entre los más grandes, los que empezamos juntos y los que se fueron sumando, se formó un grupo muy especial. Somos muy unidos y, hasta el día de hoy, nos seguimos viendo y jugando.",
+      "También extrañamos a muchos compañeros. Algunos se fueron del Club, otros dejaron de jugar y otros ya no están. Cada vez que nos juntamos los recordamos con mucho cariño: siguen presentes en las charlas y en las anécdotas de tantos partidos compartidos.",
+      "En la cancha del Poli hice, y sigo haciendo, muchos amigos, y esa amistad creció también afuera. Me gustaría nombrarlos a todos, pero son tantos que sería injusto olvidarme de alguno. Cada vez que me cruzo con alguien de aquellos años, me da una alegría inmensa.",
+      "En más de veinte años, el básquet me dio muchísimas alegrías y me permitió conocer gente muy valiosa, en San Diego y en los clubes donde jugué fuera del country. Para mí, el básquet es amistad, compañerismo y diversión. Y lo sigo disfrutando como el primer día.",
+      {
+       "h": "Al Rauli de los comienzos"
+      },
+      "Si pudiera hablarle a aquel Rauli que empezaba a jugar en San Diego, le diría que sigo siendo el mismo y que soy feliz. Nunca imaginé que el básquet me iba a regalar tantas personas y tantos buenos momentos. Siempre intenté juntar gente, invitarla a jugar y sumarla al Club, en el básquet y en otros deportes, ayudando en lo que pudiera. San Diego es parte de mi vida, y me hace feliz haber aportado algo a un lugar que me dio tanto.",
+      "Hoy veo a algunos de aquellos chicos que empezaron en el Poli y me emociona que tengan las ganas y el espíritu para seguir.",
+      {
+       "h": "Para los que vienen"
+      },
+      "A ellos, y a todos los que se van sumando, les digo: disfruten cada vez que entren a la cancha y sigan invitando a jugar a todo el que tenga ganas.",
+      "Ojalá que dentro de veinte años ustedes también se sigan juntando a jugar y se rían de las anécdotas de hoy, como nos pasa a nosotros. Y que les contagien esas mismas ganas a los que vengan después.",
+      "¿Querés jugar? Te esperamos en el Poli con el profe Juan: miércoles y viernes a las 20 h, y sábados a las 19 h. Instagram: @sandiego.basquet",
+      "Nos vemos en el Poli."
+     ]
+    },
+    {
+     "id": "padel",
+     "foto": "/ed/sd/146/notas/padel.webp",
+     "fotoPos": "center 66%",
+     "desde": 50,
+     "hasta": 53,
+     "seccion": "Pádel · Clase temática",
+     "titulo": "Una clase con",
+     "tituloCursiva": "una campeona del mundo",
+     "bajada": "Lili Patrón, pionera del pádel femenino argentino y campeona mundial de tenis seniors, llegó a San Diego con una clase temática para las jugadoras del Club. Hubo ejercicios, juego, mucha risa y, al final, entrega de premios.",
+     "cuerpo": [
+      "Hay clases que se recuerdan por lo que se aprende y otras por quién las da. Esta tuvo las dos cosas. En las canchas de pádel de San Diego, Lili Patrón, una de las grandes pioneras del pádel femenino en la Argentina, propuso una clase temática para las jugadoras del Club, con ejercicios en cancha y juego.",
+      "Con micrófono y planilla en mano, Lili fue guiando cada ejercicio y corrigiendo golpes. Y la jornada terminó como terminan las buenas tardes de deporte en San Diego: con fotos, abrazos y entrega de premios.",
+      {
+       "h": "Quién es Lili Patrón"
+      },
+      "1998 a hoy · Jugadora de primera categoría de pádel.",
+      "2024 · Integrante de la selección argentina de veteranas en el Mundial de Pádel de Alicante, España.",
+      "2022 · Campeona del mundo de tenis seniors en dobles damas, en el World Individual Championship de Palm Beach, Estados Unidos.",
+      "2019 · Campeona del mundo de tenis seniors en dobles mixtos, en el World Individual Championship de Lisboa, Portugal.",
+      "2017 · Doble campeona del mundo de tenis seniors, en dobles damas y dobles mixtos, en el World Individual Championship de Miami, Estados Unidos. Número uno del ranking nacional de beach tennis de la Asociación Argentina de Tenis y campeona de los torneos nacionales de tenis playa en Pinamar, Mar del Plata y Rosario.",
+      "2014 · Campeona mundial de tenis seniors en dobles mixtos en Palm Beach, Estados Unidos. Con la selección argentina, medalla de bronce en tenis playa (singles) en los Juegos Suramericanos de Playa de Vargas, Venezuela.",
+      "1988–1997 · Jugadora profesional de pádel y presidenta de la A.Fe.P., la primera Asociación de Pádel Femenino. Integró el primer selectivo que viajó a España, donde ganó, entre otros, los abiertos de La Moraleja, Madrid y Bilbao.",
+      {
+       "h": "Sonrisas y premios"
+      },
+      "Gracias A Perfumum BUE by Marta Harff, Meraki y CoBerGrip, que acompañaron la jornada con los premios.",
+      "Nos vemos en la cancha."
+     ]
+    },
+    {
+     "id": "interescuelas",
+     "foto": "/ed/sd/146/notas/interescuelas.webp",
+     "fotoPos": "center 40%",
+     "desde": 54,
+     "hasta": 57,
+     "seccion": "Pádel · Escuelas",
+     "titulo": "Pádel, amigos y",
+     "tituloCursiva": "medallas para todos",
+     "bajada": "Las escuelas de pádel de San Diego y San Patricio se juntaron en nuestras canchas para una jornada de partidos, nervios lindos y muchas sonrisas.",
+     "cuerpo": []
+    },
+    {
+     "id": "garden",
+     "foto": "/ed/sd/146/notas/garden.webp",
+     "fotoPos": "center 50%",
+     "desde": 58,
+     "hasta": 59,
+     "seccion": "Garden Club",
+     "titulo": "Navidad en casa,",
+     "tituloCursiva": "con lo que da el jardín",
+     "bajada": "Ramas, piñas, frutas y las plantas que ya tenemos alcanzan para llenar la casa de espíritu navideño. Ideas simples, lindas y económicas para ir preparando las fiestas.",
+     "cuerpo": [
+      "Empecemos a pensar en la Navidad y en todo lo que podemos hacer antes de que llegue.",
+      {
+       "h": "Cada rincón cuenta"
+      },
+      "Todos los rincones de la casa pueden redecorarse con motivos navideños: la chimenea, la escalera, las ventanas, la puerta de entrada, la mesa principal y cualquier espacio que se nos ocurra. Para lograr los arreglos más originales no hacen falta demasiados elementos, ni caros.",
+      {
+       "h": "Qué vamos a necesitar"
+      },
+      "Ramas de pino, de eucalipto y de muérdago.",
+      "Hojas de níspero y de hiedra.",
+      "Manzanas verdes y rojas.",
+      "Piñas al natural, o pintadas o barnizadas.",
+      "Esferas de colores o metalizadas.",
+      "Cintas, lazos y moños: rojos, verdes, azules, escoceses, blancos, plateados o dorados.",
+      "Las ramas de sauce eléctrico merecen un capítulo aparte: son maleables y sirven para armar diseños para las puertas o para decorar el árbol, al natural o pintadas. Con ellas también podemos hacer esferas, grandes o pequeñitas, para marcar dónde se sentará cada comensal.",
+      {
+       "h": "Las plantas que ya tenemos"
+      },
+      "Aprovechar las plantas que ya están en casa es una manera ingeniosa de sumar espíritu navideño sin comprar nada nuevo. Podemos colocar luces LED delicadas entre las ramas o alrededor de las macetas para crear una atmósfera cálida y festiva.",
+      "Además, sumar pequeños adornos temáticos o cintas festivas alrededor de las plantas le agrega un toque extra de alegría navideña.",
+      "La idea es usar la imaginación con lo que tenemos en el jardín, para crear un clima cálido y contenedor para el festejo en familia."
+     ]
+    },
+    {
+     "id": "servicios",
+     "foto": "/ed/sd/146/p70-800.webp",
+     "fotoPos": "center 30%",
+     "desde": 70,
+     "hasta": 71,
+     "seccion": "Guía de servicios",
+     "titulo": "Servicios",
+     "tituloCursiva": "recomendados",
+     "bajada": "Todos los contactos de los servicios recomendados de San Diego.",
+     "cuerpo": []
+    }
+   ],
+   "slots": {
+    "1": "/ed/sd/146/p01-1600.webp",
+    "2": "/ed/sd/146/p02-1600.webp",
+    "3": "/ed/sd/146/p03-1600.webp",
+    "4": "/ed/sd/146/p04-1600.webp",
+    "5": "/ed/sd/146/p05-1600.webp",
+    "6": "/ed/sd/146/p06-1600.webp",
+    "7": "/ed/sd/146/p07-1600.webp",
+    "8": "/ed/sd/146/p08-1600.webp",
+    "9": "/ed/sd/146/p09-1600.webp",
+    "10": "/ed/sd/146/p10-1600.webp",
+    "11": "/ed/sd/146/p11-1600.webp",
+    "12": "/ed/sd/146/p12-1600.webp",
+    "13": "/ed/sd/146/p13-1600.webp",
+    "14": "/ed/sd/146/p14-1600.webp",
+    "15": "/ed/sd/146/p15-1600.webp",
+    "16": "/ed/sd/146/p16-1600.webp",
+    "17": "/ed/sd/146/p17-1600.webp",
+    "18": "/ed/sd/146/p18-1600.webp",
+    "19": "/ed/sd/146/p19-1600.webp",
+    "20": "/ed/sd/146/p20-1600.webp",
+    "21": "/ed/sd/146/p21-1600.webp",
+    "22": "/ed/sd/146/p22-1600.webp",
+    "23": "/ed/sd/146/p23-1600.webp",
+    "24": "/ed/sd/146/p24-1600.webp",
+    "25": "/ed/sd/146/p25-1600.webp",
+    "26": "/ed/sd/146/p26-1600.webp",
+    "27": "/ed/sd/146/p27-1600.webp",
+    "28": "/ed/sd/146/p28-1600.webp",
+    "29": "/ed/sd/146/p29-1600.webp",
+    "30": "/ed/sd/146/p30-1600.webp",
+    "31": "/ed/sd/146/p31-1600.webp",
+    "32": "/ed/sd/146/p32-1600.webp",
+    "33": "/ed/sd/146/p33-1600.webp",
+    "34": "/ed/sd/146/p34-1600.webp",
+    "35": "/ed/sd/146/p35-1600.webp",
+    "36": "/ed/sd/146/p36-1600.webp",
+    "37": "/ed/sd/146/p37-1600.webp",
+    "38": "/ed/sd/146/p38-1600.webp",
+    "39": "/ed/sd/146/p39-1600.webp",
+    "40": "/ed/sd/146/p40-1600.webp",
+    "41": "/ed/sd/146/p41-1600.webp",
+    "42": "/ed/sd/146/p42-1600.webp",
+    "43": "/ed/sd/146/p43-1600.webp",
+    "44": "/ed/sd/146/p44-1600.webp",
+    "45": "/ed/sd/146/p45-1600.webp",
+    "46": "/ed/sd/146/p46-1600.webp",
+    "47": "/ed/sd/146/p47-1600.webp",
+    "48": "/ed/sd/146/p48-1600.webp",
+    "49": "/ed/sd/146/p49-1600.webp",
+    "50": "/ed/sd/146/p50-1600.webp",
+    "51": "/ed/sd/146/p51-1600.webp",
+    "52": "/ed/sd/146/p52-1600.webp",
+    "53": "/ed/sd/146/p53-1600.webp",
+    "54": "/ed/sd/146/p54-1600.webp",
+    "55": "/ed/sd/146/p55-1600.webp",
+    "56": "/ed/sd/146/p56-1600.webp",
+    "57": "/ed/sd/146/p57-1600.webp",
+    "58": "/ed/sd/146/p58-1600.webp",
+    "59": "/ed/sd/146/p59-1600.webp",
+    "60": "/ed/sd/146/p60-1600.webp",
+    "61": "/ed/sd/146/p61-1600.webp",
+    "62": "/ed/sd/146/p62-1600.webp",
+    "63": "/ed/sd/146/p63-1600.webp",
+    "64": "/ed/sd/146/p64-1600.webp",
+    "65": "/ed/sd/146/p65-1600.webp",
+    "66": "/ed/sd/146/p66-1600.webp",
+    "67": "/ed/sd/146/p67-1600.webp",
+    "68": "/ed/sd/146/p68-1600.webp",
+    "69": "/ed/sd/146/p69-1600.webp",
+    "70": "/ed/sd/146/p70-1600.webp",
+    "71": "/ed/sd/146/p71-1600.webp",
+    "72": "/ed/sd/146/p72-1600.webp",
+    "73": "/ed/sd/146/p73-1600.webp",
+    "74": "/ed/sd/146/p74-1600.webp"
+   },
+   "avisos": [
+    {
+     "url": "https://www.dework.com.ar/ir/audi-buenos-aires",
+     "marca": "Audi Buenos Aires",
+     "imagen": "/ed/sd/146/p02-800.webp",
+     "pagina": 2
+    },
+    {
+     "url": "https://www.dework.com.ar/ir/ancarola-racca",
+     "marca": "Ancarola & Racca",
+     "imagen": "/ed/sd/146/p03-800.webp",
+     "pagina": 3
+    },
+    {
+     "url": "https://www.dework.com.ar/ir/luis-pasteur",
+     "marca": "Luis Pasteur",
+     "imagen": "/ed/sd/146/p05-800.webp",
+     "pagina": 5
+    },
+    {
+     "url": "https://www.dework.com.ar/ir/tiernisima",
+     "marca": "Tiernísima",
+     "imagen": "/ed/sd/146/avisos/p28-tiernisima-vertical-800.webp",
+     "pagina": 28,
+     "formato": "vertical"
+    },
+    {
+     "url": "https://www.dework.com.ar/ir/panalera-san-diego",
+     "marca": "Pañalera San Diego",
+     "imagen": "/ed/sd/146/avisos/p28-panalera-san-diego-vertical-800.webp",
+     "pagina": 28,
+     "formato": "vertical"
+    },
+    {
+     "url": "https://www.dework.com.ar/ir/punto-golf-shop",
+     "marca": "Punto Golf Shop",
+     "imagen": "/ed/sd/146/avisos/p39-punto-golf-shop-vertical-800.webp",
+     "pagina": 39,
+     "formato": "vertical"
+    },
+    {
+     "url": "https://www.dework.com.ar/ir/ferreteria-cerrajeria-san-diego",
+     "marca": "Ferretería & Cerrajería San Diego",
+     "imagen": "/ed/sd/146/avisos/p39-ferreteria-cerrajeria-san-diego-vertical-800.webp",
+     "pagina": 39,
+     "formato": "vertical"
+    },
+    {
+     "url": "https://www.dework.com.ar/ir/centro-de-estetica-graciela-merlin",
+     "marca": "Centro de Estética Graciela Merlín",
+     "imagen": "/ed/sd/146/avisos/p62-centro-de-estetica-graciela-merlin-800.webp",
+     "pagina": 62
+    },
+    {
+     "url": "https://www.dework.com.ar/ir/technical-roll",
+     "marca": "Technical Roll",
+     "imagen": "/ed/sd/146/avisos/p62-technical-roll-800.webp",
+     "pagina": 62
+    },
+    {
+     "url": "https://www.dework.com.ar/ir/tubotherm-grupo-dema",
+     "marca": "Tubotherm · Grupo Dema",
+     "imagen": "/ed/sd/146/p63-800.webp",
+     "pagina": 63
+    },
+    {
+     "url": "https://www.dework.com.ar/ir/grupo-r",
+     "marca": "Grupo R",
+     "imagen": "/ed/sd/146/p64-800.webp",
+     "pagina": 64
+    },
+    {
+     "url": "https://www.dework.com.ar/ir/tienta-helados",
+     "marca": "Tienta Helados",
+     "imagen": "/ed/sd/146/p65-800.webp",
+     "pagina": 65
+    },
+    {
+     "url": "https://www.dework.com.ar/ir/emma-pierangeli",
+     "marca": "Emma Pierangeli",
+     "imagen": "/ed/sd/146/avisos/p66-emma-pierangeli-vertical-800.webp",
+     "pagina": 66,
+     "formato": "vertical"
+    },
+    {
+     "url": "https://www.dework.com.ar/ir/coldwell-banker-wings",
+     "marca": "Coldwell Banker Wings",
+     "imagen": "/ed/sd/146/p67-800.webp",
+     "pagina": 67
+    }
+   ],
+   "renderer": "dework-estudio",
+   "compartir": {
+    "og": "/ed/sd/146/og-1200x630.jpg",
+    "mes": "Diciembre 2026",
+    "notas": [
+     "Maxi campeón: un equipo, una familia",
+     "San Diego, en las grandes ligas del polo",
+     "Los mejores jinetes en San Diego",
+     "Gracias por un año más juntos"
+    ],
+    "titulo": "San Diego La Revista · Edición 146 · Diciembre 2026",
+    "whatsapp": "/ed/sd/146/whatsapp-1080.jpg"
+   },
+   "errorPages": [],
+   "isAllSpread": false,
+   "isSpreadPDF": false,
+   "totalPdfPages": 74,
+   "pageDimensions": {
+    "h": 841.89,
+    "w": 595.276
+   }
+  }
+ },
+ {
   "issue_number": 145,
   "title": "San Diego La Revista · Edición n° 145",
   "published_at": "2026-11-09T22:16:33.882Z",
