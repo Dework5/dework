@@ -865,6 +865,25 @@
   "aprobado": "2026-11-07"
  },
  {
+  "id": "historia-ya-salio-146",
+  "tipo": "historia",
+  "cuando": "2026-12-02T17:50:00-03:00",
+  "imagenes": [
+   "/ig/146/web/ya-salio-146-historia.jpg"
+  ],
+  "aprobado": "2026-12-02"
+ },
+ {
+  "id": "post-ya-salio-146",
+  "tipo": "post",
+  "cuando": "2026-12-02T17:51:00-03:00",
+  "imagenes": [
+   "/ig/146/web/ya-salio-146-post.jpg"
+  ],
+  "texto": "📖✨ ¡Ya salió San Diego La Revista nº 146!\n\nLa edición de diciembre llega con los campeones del Maxi en la tapa ⚽🏆, el polo de San Diego en las grandes ligas 🐎, los mejores jinetes del hípico, la Cena de Campeones de golf ⛳, veinte años de básquet 🏀, pádel con Lili Patrón 🎾, ideas para decorar la Navidad con lo que da el jardín 🎄 y la nota de fin de año.\n\n👉 Leela gratis en dework.com.ar/sandiego (link en la bio)\n\n¡Felices fiestas, comunidad de San Diego! 💚\n\n#SanDiegoCountryClub #SanDiegoLaRevista #CountrySanDiego #Pilar",
+  "aprobado": "2026-12-02"
+ },
+ {
   "id": "hoy-jueves-20261203",
   "tipo": "historia",
   "cuando": "2026-12-03T08:00:00-03:00",
