@@ -2,11 +2,9 @@
 
 import { useEffect, useRef, useState } from 'react'
 import { X, ArrowRight } from 'lucide-react'
-import { Bodoni_Moda, Libre_Caslon_Text } from 'next/font/google'
+import { caslon, bodoni } from '@/lib/fuentes'
 import type { Nota } from '@/lib/types'
 
-const bodoni = Bodoni_Moda({ subsets: ['latin'], weight: ['400', '500'], style: ['normal', 'italic'], display: 'swap' })
-const caslon = Libre_Caslon_Text({ subsets: ['latin'], weight: ['400', '700'], style: ['normal', 'italic'], display: 'swap' })
 
 const VERDE = '#16362B', CREMA = '#F4EFE4', ORO = '#B08D57'
 

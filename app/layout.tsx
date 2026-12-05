@@ -1,25 +1,10 @@
 import type { Metadata } from 'next'
-import { Bodoni_Moda, Libre_Caslon_Text } from 'next/font/google'
+import { caslon, bodoni } from '@/lib/fuentes'
 import './globals.css'
 import { SiteShell } from '@/components/layout/SiteShell'
 import { Analytics } from '@vercel/analytics/next'
 
-// Misma tipografía que la revista (diseño "Club")
-const caslon = Libre_Caslon_Text({
-  subsets: ['latin'],
-  variable: '--font-caslon',
-  weight: ['400', '700'],
-  style: ['normal', 'italic'],
-  display: 'swap',
-})
-
-const bodoni = Bodoni_Moda({
-  subsets: ['latin'],
-  variable: '--font-bodoni',
-  weight: ['400', '500', '700'],
-  style: ['normal', 'italic'],
-  display: 'swap',
-})
+// Misma tipografía que la revista (diseño "Club"): lib/fuentes.ts
 
 export const metadata: Metadata = {
   // las imágenes para compartir (WhatsApp) ahora están en el propio sitio: links completos
