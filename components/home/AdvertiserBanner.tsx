@@ -84,7 +84,7 @@ export function AdvertiserBanner() {
             </div>
             <div className="space-y-1">
               <div className="text-4xl lg:text-5xl font-display font-bold text-white">
-                <CountUp end={5} suffix=" años" />
+                <CountUp end={new Date().getFullYear() - 2014} suffix=" años" />
               </div>
               <div className="text-white/70 font-body text-sm">Publicando sin parar</div>
             </div>

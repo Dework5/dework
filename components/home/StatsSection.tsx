@@ -16,6 +16,9 @@ function Counter({ end, suffix = '' }: { end: number; suffix?: string }) {
   return <span ref={ref}>{n.toLocaleString('es-AR')}{suffix}</span>
 }
 
+// Años publicando: arrancó en 2014, así que suma uno solo cada enero (2026 = 12, enero 2027 = 13)
+const ANIOS = new Date().getFullYear() - 2014
+
 const STATS = [
   {
     end: 201, suffix: '+',
@@ -30,7 +33,7 @@ const STATS = [
     italic: false,
   },
   {
-    end: 11, suffix: '',
+    end: ANIOS, suffix: '',
     label: 'AÑOS PUBLICANDO',
     sub: 'Sin parar, mes a mes',
     italic: true,
