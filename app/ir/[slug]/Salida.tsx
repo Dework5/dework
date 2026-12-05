@@ -1,14 +1,19 @@
 'use client'
 
 import { useEffect } from 'react'
+import { registrar } from '@/lib/registrar'
 
 // Muestra "Abriendo…" un instante (lo justo para que se registre la visita) y lleva al anunciante.
 export function Salida({ marca, url }: { marca: string; url: string }) {
   const esWa = url.includes('wa.me/')
   useEffect(() => {
+    // Cuenta el clic para /estadisticas (de qué edición y página vino, si llegó desde la revista)
+    const q = new URLSearchParams(window.location.search)
+    const p = parseInt(q.get('p') ?? '', 10)
+    registrar({ tipo: 'click', marca, destino: url, edicion: q.get('ed') ?? 'web', pagina: Number.isFinite(p) ? p : undefined })
     const t = setTimeout(() => window.location.replace(url), 600)
     return () => clearTimeout(t)
-  }, [url])
+  }, [url, marca])
   return (
     <main className="min-h-screen flex flex-col items-center justify-center text-center px-6 bg-dw-black">
       <p className="text-dw-gold text-[10px] tracking-[0.35em] uppercase mb-4">San Diego La Revista · Recomendados</p>

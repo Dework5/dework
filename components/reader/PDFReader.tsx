@@ -6,6 +6,7 @@ import { ChevronLeft, ChevronRight, ZoomIn, ZoomOut, Minimize2, BookOpen, List, 
 import * as pdfjsLib from 'pdfjs-dist'
 import type { PreRenderedImages, Nota } from '@/lib/types'
 import NoteReader from './NoteReader'
+import { registrar, registrarUnaVez } from '@/lib/registrar'
 
 pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://unpkg.com/pdfjs-dist@' + pdfjsLib.version + '/build/pdf.worker.min.js'
 
@@ -29,6 +30,8 @@ export function PDFReader({
   backUrl, publicationName, issueTitle,
   preRendered, imagesStatus,
 }: PDFReaderProps) {
+  // Número de edición para las estadísticas (/estadisticas): "#146" -> "146"
+  const edicionNum = (issueTitle ?? '').replace(/[^0-9]/g, '') || (issueId ?? '')
   const imagesReady = (
     imagesStatus === 'ready' &&
     !!preRendered?.slots &&
@@ -156,7 +159,8 @@ export function PDFReader({
         body:    JSON.stringify({ issueId, sessionId: sid }),
       }).catch(() => {})
     } catch (_) {}
-  }, [issueId])
+    registrarUnaVez(`vista_${edicionNum}`, { tipo: 'vista', edicion: edicionNum })
+  }, [issueId, edicionNum])
 
   // ── Load: pre-rendered images or PDF.js fallback ─────────────────────────
   useEffect(() => {
@@ -476,6 +480,22 @@ export function PDFReader({
       .filter(l => l.url && l.title && !vistos.has(l.title) && vistos.add(l.title))
   })()
   const siguienteDe = (n: Nota) => notas[notas.findIndex(x => x.id === n.id) + 1] ?? null
+  // Clics: los avisos van por /ir/<anunciante>, que ya cuenta el clic; se le agrega de qué edición y página vino.
+  // Los demás enlaces (Instagram, webs) se cuentan acá.
+  const conOrigen = (url: string, pag: number) =>
+    url.includes('/ir/') ? `${url}${url.includes('?') ? '&' : '?'}ed=${edicionNum}&p=${pag}` : url
+  const clicDirecto = (url: string, pag: number, marca?: string) => {
+    if (!url.includes('/ir/')) registrar({ tipo: 'click', edicion: edicionNum, pagina: pag, destino: url, marca })
+  }
+
+  // Estadísticas: cada página vista cuenta una vez por visita (en pliego doble, las dos)
+  useEffect(() => {
+    if (isLoading) return
+    const pags = [currentPage, ...(double && !isCover && currentPage + 1 <= numPages ? [currentPage + 1] : [])]
+    const t = setTimeout(() => pags.forEach(p => registrarUnaVez(`pag_${edicionNum}_${p}`, { tipo: 'pagina', edicion: edicionNum, pagina: p })), 1200)
+    return () => clearTimeout(t)
+  }, [currentPage, double, isCover, numPages, isLoading, edicionNum])
+
   const pageLabel = (double && !isCover && currentPage + 1 <= numPages)
     ? `${currentPage} – ${currentPage + 1}`
     : String(currentPage)
@@ -562,7 +582,7 @@ export function PDFReader({
           }
           const titulo = l.title ?? (l.page ? `Ir a la pág. ${l.page}` : l.url)
           return l.url
-            ? <a key={i} href={l.url} target="_blank" rel="noopener noreferrer" title={titulo} aria-label={titulo} style={style} className="hover:bg-black/5 transition-colors" onPointerDown={e => e.stopPropagation()} />
+            ? <a key={i} href={conOrigen(l.url!, n)} target="_blank" rel="noopener noreferrer" title={titulo} aria-label={titulo} style={style} className="hover:bg-black/5 transition-colors" onPointerDown={e => e.stopPropagation()} onClick={() => clicDirecto(l.url!, n, l.title)} />
             : <button key={i} type="button" title={titulo} aria-label={titulo} style={style} className="hover:bg-black/5 transition-colors" onPointerDown={e => e.stopPropagation()} onTouchStart={e => e.stopPropagation()} onClick={e => { e.stopPropagation(); if (l.page) { setVolverA(pageRef.current); goToPage(l.page) } }} />
         })}
       </div>
@@ -688,7 +708,8 @@ export function PDFReader({
         {!isLoading && !isZoomed && (notas.length > 0 || Object.keys(preRendered?.links ?? {}).length > 0) && (
           <div className="h-12 flex items-end justify-center gap-2 flex-wrap max-w-[96vw]">
             {avisosVisibles.map(l => (
-              <a key={l.title} href={l.url} target="_blank" rel="noopener noreferrer"
+              <a key={l.title} href={conOrigen(l.url!, currentPage)} target="_blank" rel="noopener noreferrer"
+                onClick={() => clicDirecto(l.url!, currentPage, l.title)}
                 className="flex items-center gap-1.5 rounded-full shadow-sm hover:shadow-md transition-shadow"
                 style={{ background: '#F4EFE4', color: '#16362B', border: '1px solid #B08D57', padding: '8px 16px', animation: 'dwIn .3s ease-out' }}>
                 <ExternalLink size={13} style={{ color: '#B08D57' }} />
