@@ -1151,6 +1151,15 @@
   "aprobado": "2026-12-02"
  },
  {
+  "id": "leela146-tapa-20261207",
+  "tipo": "historia",
+  "cuando": "2026-12-07T09:38:00-03:00",
+  "imagenes": [
+   "/ig/146/leela/leela-20261207-tapa.jpg"
+  ],
+  "aprobado": "2026-12-07"
+ },
+ {
   "id": "qr-house-tenis-20261207",
   "tipo": "historia",
   "cuando": "2026-12-07T10:30:00-03:00",
@@ -1185,15 +1194,6 @@
    "/ig/146/historias/merlin.jpg"
   ],
   "aprobado": "2026-12-02"
- },
- {
-  "id": "leela146-tapa-20261207",
-  "tipo": "historia",
-  "cuando": "2026-12-07T19:30:00-03:00",
-  "imagenes": [
-   "/ig/146/leela/leela-20261207-tapa.jpg"
-  ],
-  "aprobado": "2026-12-07"
  },
  {
   "id": "historia146-technicalroll-20261207",
