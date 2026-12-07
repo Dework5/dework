@@ -1187,6 +1187,15 @@
   "aprobado": "2026-12-02"
  },
  {
+  "id": "leela146-tapa-20261207",
+  "tipo": "historia",
+  "cuando": "2026-12-07T19:30:00-03:00",
+  "imagenes": [
+   "/ig/146/leela/leela-20261207-tapa.jpg"
+  ],
+  "aprobado": "2026-12-07"
+ },
+ {
   "id": "historia146-technicalroll-20261207",
   "tipo": "historia",
   "cuando": "2026-12-07T21:00:00-03:00",
@@ -1368,6 +1377,15 @@
    "/ig/146/historias/tubotherm.jpg"
   ],
   "aprobado": "2026-12-02"
+ },
+ {
+  "id": "leela146-polo-20261210",
+  "tipo": "historia",
+  "cuando": "2026-12-10T19:30:00-03:00",
+  "imagenes": [
+   "/ig/146/leela/leela-20261210-polo.jpg"
+  ],
+  "aprobado": "2026-12-07"
  },
  {
   "id": "historia146-colonia-20261210",
@@ -1598,6 +1616,15 @@
   "aprobado": "2026-12-02"
  },
  {
+  "id": "leela146-maxi-20261214",
+  "tipo": "historia",
+  "cuando": "2026-12-14T19:30:00-03:00",
+  "imagenes": [
+   "/ig/146/leela/leela-20261214-maxi.jpg"
+  ],
+  "aprobado": "2026-12-07"
+ },
+ {
   "id": "historia146-technicalroll-20261214",
   "tipo": "historia",
   "cuando": "2026-12-14T21:00:00-03:00",
@@ -1752,6 +1779,15 @@
    "/ig/146/historias/tubotherm.jpg"
   ],
   "aprobado": "2026-12-02"
+ },
+ {
+  "id": "leela146-hipico-20261217",
+  "tipo": "historia",
+  "cuando": "2026-12-17T19:30:00-03:00",
+  "imagenes": [
+   "/ig/146/leela/leela-20261217-hipico.jpg"
+  ],
+  "aprobado": "2026-12-07"
  },
  {
   "id": "historia146-colonia-20261217",
@@ -1955,6 +1991,15 @@
   "aprobado": "2026-12-02"
  },
  {
+  "id": "leela146-basquet-20261221",
+  "tipo": "historia",
+  "cuando": "2026-12-21T19:30:00-03:00",
+  "imagenes": [
+   "/ig/146/leela/leela-20261221-basquet.jpg"
+  ],
+  "aprobado": "2026-12-07"
+ },
+ {
   "id": "historia146-technicalroll-20261221",
   "tipo": "historia",
   "cuando": "2026-12-21T21:00:00-03:00",
@@ -2082,6 +2127,15 @@
    "/ig/146/qr/equitacion.jpg"
   ],
   "aprobado": "2026-12-02"
+ },
+ {
+  "id": "leela146-garden-20261224",
+  "tipo": "historia",
+  "cuando": "2026-12-24T11:00:00-03:00",
+  "imagenes": [
+   "/ig/146/leela/leela-20261224-garden.jpg"
+  ],
+  "aprobado": "2026-12-07"
  },
  {
   "id": "historia146-panalera-20261224",
@@ -2312,6 +2366,15 @@
   "aprobado": "2026-12-02"
  },
  {
+  "id": "leela146-padel-20261228",
+  "tipo": "historia",
+  "cuando": "2026-12-28T19:30:00-03:00",
+  "imagenes": [
+   "/ig/146/leela/leela-20261228-padel.jpg"
+  ],
+  "aprobado": "2026-12-07"
+ },
+ {
   "id": "historia146-technicalroll-20261228",
   "tipo": "historia",
   "cuando": "2026-12-28T21:00:00-03:00",
@@ -2421,6 +2484,15 @@
    "/ig/146/qr/futbol.jpg"
   ],
   "aprobado": "2026-12-02"
+ },
+ {
+  "id": "leela146-editorial-20261231",
+  "tipo": "historia",
+  "cuando": "2026-12-31T11:00:00-03:00",
+  "imagenes": [
+   "/ig/146/leela/leela-20261231-editorial.jpg"
+  ],
+  "aprobado": "2026-12-07"
  },
  {
   "id": "historia146-panalera-20261231",
