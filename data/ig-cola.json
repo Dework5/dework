@@ -1262,6 +1262,21 @@
   "aprobado": "2026-12-02"
  },
  {
+  "id": "carrusel146-polo-v2",
+  "tipo": "carrusel",
+  "cuando": "2026-12-08T20:00:00-03:00",
+  "imagenes": [
+   "/ig/146/notas/03-polo/01.jpg",
+   "/ig/146/notas/03-polo/02.jpg",
+   "/ig/146/notas/03-polo/03.jpg",
+   "/ig/146/notas/03-polo/04.jpg",
+   "/ig/146/notas/03-polo/05.jpg",
+   "/ig/146/notas/03-polo/06.jpg"
+  ],
+  "texto": "🐎 San Diego, en las grandes ligas del polo.\nCon una alineación de 24 goles, San Diego Lüsqtoff se ganó su lugar en la Copa Cámara de Diputados. Y Emiliano Recupero, presidente del polo de San Diego, le contó a Adolfo Cambiaso el gran momento que vive el Club.\nLeé la nota completa: link en la bio.\n#SanDiegoCountryClub #SanDiegoLaRevista #CountrySanDiego #Polo",
+  "aprobado": "2026-12-08"
+ },
+ {
   "id": "historia146-grupor-20261208",
   "tipo": "historia",
   "cuando": "2026-12-08T21:00:00-03:00",

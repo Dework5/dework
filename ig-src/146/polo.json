@@ -1,0 +1,68 @@
+{
+ "salida": "/ig/146/notas/03-polo",
+ "seccion": "POLO",
+ "numero": "146",
+ "mes": "Diciembre 2026",
+ "pie": "San Diego La Revista",
+ "tapa": "public/ed/sd/146/tapa.jpg",
+ "placas": [
+  {
+   "tipo": "portada",
+   "foto": "ig-src/146/polo/equipo.png",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "arriba": 0.0,
+   "titulo": "San Diego, <i>en las grandes ligas del polo</i>",
+   "bajada": "Con una alineación de 24 goles, San Diego Lüsqtoff se ganó su lugar en la Copa Cámara de Diputados.",
+   "alto": 660
+  },
+  {
+   "tipo": "datos",
+   "titulo": "Cuatro jugadores, <i>24 goles</i>",
+   "bajada": "Una alineación de 6 goles de handicap cada uno, con un mismo objetivo y la camiseta del Club.",
+   "items": [
+    [
+     "6",
+     "Juan Eduardo Harriott (h)"
+    ],
+    [
+     "6",
+     "Marcos Harriott"
+    ],
+    [
+     "6",
+     "Felipe Bargallo"
+    ],
+    [
+     "6",
+     "Manuel Fernández Llorente"
+    ]
+   ]
+  },
+  {
+   "tipo": "foto",
+   "foto": "ig-src/146/polo/tablero.png",
+   "ajuste": "entera",
+   "texto": "En los tableros: San Diego (24 goles) frente a La Dolfina II (32 goles)."
+  },
+  {
+   "tipo": "foto",
+   "foto": "ig-src/146/polo/selfie.png",
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "arriba": 0.0,
+   "texto": "Emiliano Recupero, presidente del polo de San Diego, junto a Adolfo Cambiaso, el mejor jugador del mundo."
+  },
+  {
+   "tipo": "cita",
+   "texto": "Hay temporadas en las que todo empieza a encajar."
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
