@@ -241,6 +241,16 @@
       "page": 70,
       "title": "Servicios recomendados"
      }
+    ],
+    "70": [
+     {
+      "x": 0.7241,
+      "y": 0.3927,
+      "w": 0.2018,
+      "h": 0.2246,
+      "url": "https://www.dework.com.ar/ir/doya-wines",
+      "title": "Doya Wines"
+     }
     ]
    },
    "notas": [
