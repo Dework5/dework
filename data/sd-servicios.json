@@ -153,6 +153,15 @@
   "imagen": "/servicios/emma-pierangeli.webp"
  },
  {
+  "marca": "Doya Wines",
+  "nombre": "Doya Wines",
+  "rubro": "Vinos de alta gama · Vajilla y cajas personalizadas",
+  "tel": "11 3941-5980",
+  "seccion": "Gastronomía y compras",
+  "whatsapp": "https://wa.me/5491139415980",
+  "imagen": "/servicios/doya-wines.webp"
+ },
+ {
   "marca": "Clases de Música",
   "nombre": "Clases de Música",
   "rubro": "Guitarra, piano, canto y ukelele",

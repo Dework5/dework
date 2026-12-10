@@ -1403,6 +1403,15 @@
   "aprobado": "2026-12-07"
  },
  {
+  "id": "historia146-doya-20261210",
+  "tipo": "historia",
+  "cuando": "2026-12-10T19:40:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/doya-wines.jpg"
+  ],
+  "aprobado": "2026-12-10"
+ },
+ {
   "id": "historia146-colonia-20261210",
   "tipo": "historia",
   "cuando": "2026-12-10T21:00:00-03:00",
@@ -1446,6 +1455,15 @@
    "/ig/146/historias/tiernissima.jpg"
   ],
   "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-doya-20261211",
+  "tipo": "historia",
+  "cuando": "2026-12-11T13:20:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/doya-wines.jpg"
+  ],
+  "aprobado": "2026-12-10"
  },
  {
   "id": "historia146-ferreteria-20261211",
@@ -1676,6 +1694,15 @@
   "aprobado": "2026-12-02"
  },
  {
+  "id": "historia146-doya-20261215",
+  "tipo": "historia",
+  "cuando": "2026-12-15T13:20:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/doya-wines.jpg"
+  ],
+  "aprobado": "2026-12-10"
+ },
+ {
   "id": "historia146-ferreteria-20261215",
   "tipo": "historia",
   "cuando": "2026-12-15T17:00:00-03:00",
@@ -1839,6 +1866,15 @@
    "/ig/146/historias/tiernissima.jpg"
   ],
   "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-doya-20261218",
+  "tipo": "historia",
+  "cuando": "2026-12-18T13:20:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/doya-wines.jpg"
+  ],
+  "aprobado": "2026-12-10"
  },
  {
   "id": "historia146-ferreteria-20261218",
@@ -2049,6 +2085,15 @@
    "/ig/146/historias/tiernissima.jpg"
   ],
   "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-doya-20261222",
+  "tipo": "historia",
+  "cuando": "2026-12-22T13:20:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/doya-wines.jpg"
+  ],
+  "aprobado": "2026-12-10"
  },
  {
   "id": "historia146-ferreteria-20261222",
@@ -2282,6 +2327,15 @@
   "aprobado": "2026-12-02"
  },
  {
+  "id": "historia146-doya-20261226",
+  "tipo": "historia",
+  "cuando": "2026-12-26T13:20:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/doya-wines.jpg"
+  ],
+  "aprobado": "2026-12-10"
+ },
+ {
   "id": "historia146-coldwell-20261226",
   "tipo": "historia",
   "cuando": "2026-12-26T17:00:00-03:00",
@@ -2415,6 +2469,15 @@
    "/ig/146/qr/equitacion.jpg"
   ],
   "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-doya-20261229",
+  "tipo": "historia",
+  "cuando": "2026-12-29T13:20:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/doya-wines.jpg"
+  ],
+  "aprobado": "2026-12-10"
  },
  {
   "id": "historia146-tiernissima-20261229",
