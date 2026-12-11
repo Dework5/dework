@@ -1,0 +1,75 @@
+{
+ "salida": "/ig/146/notas/04-hipico-v2",
+ "seccion": "HÍPICO",
+ "numero": "146",
+ "mes": "Diciembre 2026",
+ "pie": "San Diego La Revista",
+ "tapa": "public/ed/sd/146/tapa.jpg",
+ "placas": [
+  {
+   "tipo": "portada",
+   "foto": "ig-src/146/hipico/salto.jpg",
+   "foco": [0.5, 0.45],
+   "arriba": 0.0,
+   "titulo": "Los mejores jinetes <i>en San Diego</i>",
+   "bajada": "Concursos transmitidos por ESPN, un Gran Premio con los mejores jinetes del país y muchos proyectos por delante.",
+   "alto": 700
+  },
+  {
+   "tipo": "cita",
+   "texto": "Los mejores de la disciplina pasan por San Diego. Ese es nuestro diferencial.",
+   "firma": "Esteban Bariqua · Presidente de la Comisión de Hípico"
+  },
+  {
+   "tipo": "datos",
+   "tag": "GRAN PREMIO POLO JUMPING TOUR",
+   "titulo": "Los ganadores <i>del Gran Premio</i>",
+   "bajada": "Domingo 1 de noviembre, sobre 1,35/1,40 m. El concurso lo transmitió ESPN.",
+   "items": [
+    ["1°", "Guillermo Ricaldone con HJ Rimel"],
+    ["2°", "Carlos Milthaler con Josje Van't Gebergte"],
+    ["3°", "Josefina Rico con LM Máxima"],
+    ["4°", "Guillermo Ricaldone con HJ Hulk"]
+   ]
+  },
+  {
+   "tipo": "par",
+   "titulo": "Una pista <i>de primer nivel</i>",
+   "fotos": [
+    {"foto": "ig-src/146/hipico/gp-tordillo.jpg", "foco": [0.5, 0.4], "arriba": 0.0},
+    {"foto": "ig-src/146/hipico/gp-premio.jpg", "foco": [0.35, 0.4], "arriba": 0.0}
+   ],
+   "alto": 760,
+   "texto": "El Gran Premio Polo Jumping Tour y la entrega de premios. Foto: @polojumpingtour"
+  },
+  {
+   "tipo": "par",
+   "titulo": "Podios <i>del fin de semana</i>",
+   "fotos": [
+    {"foto": "ig-src/146/hipico/morenas1.jpg", "foco": [0.5, 0.35], "arriba": 0.0},
+    {"foto": "ig-src/146/hipico/morenas2.jpg", "foco": [0.5, 0.35], "arriba": 0.0}
+   ],
+   "alto": 760,
+   "texto": "Festejos del equipo de Hípico Las Morenas. Fotos: @lasmorenashipico"
+  },
+  {
+   "tipo": "foto",
+   "foto": "ig-src/146/hipico/pista.jpg",
+   "foco": [0.5, 0.5],
+   "texto": "Una vidriera para el Club: un hípico de alta competencia le suma prestigio al country y valor a cada propiedad."
+  },
+  {
+   "tipo": "par",
+   "titulo": "Lo que <i>viene</i>",
+   "fotos": [
+    {"foto": "ig-src/146/hipico/cubierto.jpg", "foco": [0.5, 0.5]},
+    {"foto": "ig-src/146/hipico/boxes1.jpg", "foco": [0.5, 0.5]}
+   ],
+   "alto": 760,
+   "texto": "Concursos de noche, pistas de pasto que resistan las lluvias y el gran sueño: un cubierto con medidas de concurso."
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}

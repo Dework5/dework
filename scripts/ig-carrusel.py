@@ -86,6 +86,15 @@ def placa(s, i, n, d):
         img = uri(recorte(s['foto'], W, H, s.get('foco', (.5, .4)), s.get('arriba'), s.get('ajuste', 'cubrir')))
         cap = f'<div class="cap">{s["texto"]}</div>' if s.get('texto') else ''
         return f'<div class="p osc"><img src="{img}" style="position:absolute;inset:0;width:{W}px;height:{H}px">{cap}{pie}</div>'
+    if t == 'par':
+        # dos fotos verticales lado a lado (para fotos angostas que a pantalla completa se verían pixeladas)
+        fw, fh = (W - 120 - 20) // 2, s.get('alto', 900)
+        imgs = ''.join(f'<img src="{uri(recorte(f["foto"], fw, fh, f.get("foco", (.5, .4)), f.get("arriba")))}" '
+                       f'style="width:{fw}px;height:{fh}px;border-radius:10px;object-fit:cover">' for f in s['fotos'])
+        tit = f'<h1 style="font-size:58px;margin-bottom:34px">{s["titulo"]}</h1>' if s.get('titulo') else ''
+        return f'''<div class="p"><div style="position:absolute;top:{s.get("top", 80)}px;left:60px;right:60px">{tit}
+<div style="display:flex;gap:20px">{imgs}</div>
+<div class="baj" style="margin-top:30px">{s.get("texto", "")}</div></div>{pie}</div>'''
     if t == 'cita':
         img = ''
         if s.get('foto'):

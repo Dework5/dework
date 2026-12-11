@@ -1496,6 +1496,31 @@
   "aprobado": "2026-12-02"
  },
  {
+  "id": "carrusel146-hipico-v2",
+  "tipo": "carrusel",
+  "cuando": "2026-12-11T19:50:00-03:00",
+  "imagenes": [
+   "/ig/146/notas/04-hipico-v2/01.jpg",
+   "/ig/146/notas/04-hipico-v2/02.jpg",
+   "/ig/146/notas/04-hipico-v2/03.jpg",
+   "/ig/146/notas/04-hipico-v2/04.jpg",
+   "/ig/146/notas/04-hipico-v2/05.jpg",
+   "/ig/146/notas/04-hipico-v2/06.jpg",
+   "/ig/146/notas/04-hipico-v2/07.jpg",
+   "/ig/146/notas/04-hipico-v2/08.jpg"
+  ],
+  "texto": "🏇 Los mejores jinetes, en San Diego.\nConcursos transmitidos por ESPN, un Gran Premio Polo Jumping Tour con los mejores jinetes y amazonas del país, podios para nuestros equipos y una lista de proyectos que sueña en grande.\n“Los mejores de la disciplina pasan por San Diego. Ese es nuestro diferencial.” — Esteban Bariqua, presidente de la Comisión de Hípico.\n📸 @polojumpingtour @lasmorenashipico @hipicosandiego\nLeé la nota completa: link en la bio.\n#SanDiegoCountryClub #SanDiegoLaRevista #CountrySanDiego #Hipico #Equitacion #SaltoEcuestre",
+  "aprobado": "2026-12-11"
+ },
+ {
+  "id": "borrar146-hipico-3placas",
+  "tipo": "borrar",
+  "cuando": "2026-12-11T19:50:00-03:00",
+  "borra": "carrusel146-hipico",
+  "imagenes": [],
+  "aprobado": "2026-12-11"
+ },
+ {
   "id": "historia146-tienta-20261211",
   "tipo": "historia",
   "cuando": "2026-12-11T21:00:00-03:00",

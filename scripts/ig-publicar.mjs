@@ -72,6 +72,16 @@ for (const x of aPublicar) {
   try {
     if (ENSAYO) { console.log(`(ensayo) publicaría ${x.tipo} ${x.id} · ${x.imagenes.join(', ')}`); continue; }
     let contenedor;
+    if (x.tipo === 'borrar') {
+      // borra del feed una pieza que ya se publicó (p. ej. un carrusel que se reemplazó por otra versión)
+      const vieja = publicadas.find(p => p.id === x.borra);
+      if (!vieja) throw new Error(`no encuentro publicada la pieza ${x.borra}`);
+      await api('/' + vieja.media, {}, 'DELETE');
+      publicadas.push({ id: x.id, media: vieja.media, borrada: x.borra, publicada: new Date().toISOString() });
+      fs.writeFileSync(ESTADO, JSON.stringify(publicadas, null, 1) + '\n');
+      console.log(`✓ borrada ${x.borra} (media ${vieja.media})`);
+      continue;
+    }
     if (x.tipo === 'comentario') {
       // comentario de la revista en un posteo ya publicado (p. ej. para mencionar a alguien)
       const { id } = await api(`/${x.media}/comments`, { message: x.texto });
