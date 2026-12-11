@@ -1,0 +1,166 @@
+{
+ "salida": "/ig/146/notas/10-escuelas-v2",
+ "seccion": "PÁDEL · ESCUELAS",
+ "placas": [
+  {
+   "tipo": "portada",
+   "foto": "ig-src/146/escuelas/portada.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "arriba": 0.0,
+   "titulo": "Pádel, amigos <i>y medallas para todos</i>",
+   "bajada": "Las escuelas de pádel de San Diego y San Patricio se juntaron en nuestras canchas para una jornada de partidos y sonrisas.",
+   "alto": 700
+  },
+  {
+   "tipo": "par",
+   "titulo": "Medallas <i>para todos</i>",
+   "fotos": [
+    {
+     "foto": "ig-src/146/escuelas/a1.jpg",
+     "foco": [
+      0.5,
+      0.35
+     ],
+     "arriba": 0.0
+    },
+    {
+     "foto": "ig-src/146/escuelas/a2.jpg",
+     "foco": [
+      0.5,
+      0.35
+     ],
+     "arriba": 0.0
+    }
+   ],
+   "alto": 760,
+   "texto": "Cada chico se llevó su medalla."
+  },
+  {
+   "tipo": "par",
+   "fotos": [
+    {
+     "foto": "ig-src/146/escuelas/a3.jpg",
+     "foco": [
+      0.5,
+      0.35
+     ],
+     "arriba": 0.0
+    },
+    {
+     "foto": "ig-src/146/escuelas/a4.jpg",
+     "foco": [
+      0.5,
+      0.4
+     ],
+     "arriba": 0.0
+    }
+   ],
+   "alto": 860,
+   "texto": "Una jornada de partidos, nervios lindos y muchas sonrisas."
+  },
+  {
+   "tipo": "par",
+   "titulo": "En la <i>cancha</i>",
+   "fotos": [
+    {
+     "foto": "ig-src/146/escuelas/b1.jpg",
+     "foco": [
+      0.5,
+      0.4
+     ],
+     "arriba": 0.0
+    },
+    {
+     "foto": "ig-src/146/escuelas/b2.jpg",
+     "foco": [
+      0.5,
+      0.4
+     ],
+     "arriba": 0.0
+    }
+   ],
+   "alto": 760,
+   "texto": "San Diego y San Patricio, red de por medio."
+  },
+  {
+   "tipo": "par",
+   "fotos": [
+    {
+     "foto": "ig-src/146/escuelas/b3.jpg",
+     "foco": [
+      0.5,
+      0.3
+     ],
+     "arriba": 0.0
+    },
+    {
+     "foto": "ig-src/146/escuelas/b4.jpg",
+     "foco": [
+      0.5,
+      0.3
+     ],
+     "arriba": 0.0
+    }
+   ],
+   "alto": 860,
+   "texto": "Concentración total antes de cada punto."
+  },
+  {
+   "tipo": "apiladas",
+   "titulo": "Amigos <i>de pádel</i>",
+   "fotos": [
+    {
+     "foto": "ig-src/146/escuelas/c1.jpg",
+     "foco": [
+      0.5,
+      0.4
+     ],
+     "arriba": 0.0
+    },
+    {
+     "foto": "ig-src/146/escuelas/chica1.jpg",
+     "foco": [
+      0.5,
+      0.4
+     ],
+     "arriba": 0.0
+    }
+   ],
+   "alto": 430,
+   "texto": "Los chicos de las dos escuelas, juntos en nuestras canchas."
+  },
+  {
+   "tipo": "par",
+   "fotos": [
+    {
+     "foto": "ig-src/146/escuelas/c3.jpg",
+     "foco": [
+      0.5,
+      0.35
+     ],
+     "arriba": 0.0
+    },
+    {
+     "foto": "ig-src/146/escuelas/c4.jpg",
+     "foco": [
+      0.5,
+      0.5
+     ],
+     "arriba": 0.0
+    }
+   ],
+   "alto": 860,
+   "texto": "Pelotas, medallas y ganas de volver a jugar."
+  },
+  {
+   "tipo": "cierre"
+  }
+ ],
+ "numero": "146",
+ "mes": "Diciembre 2026",
+ "pie": "San Diego La Revista",
+ "tapa": "public/ed/sd/146/tapa.jpg"
+}

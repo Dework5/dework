@@ -1,0 +1,101 @@
+{
+ "salida": "/ig/146/notas/05-garden-v2",
+ "seccion": "GARDEN CLUB",
+ "placas": [
+  {
+   "tipo": "portada",
+   "foto": "ig-src/146/garden/velas.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "arriba": 0.0,
+   "titulo": "Navidad en casa, <i>con lo que da el jardín</i>",
+   "bajada": "Ramas, piñas, frutas y las plantas que ya tenemos alcanzan para llenar la casa de espíritu navideño.",
+   "alto": 700
+  },
+  {
+   "tipo": "texto",
+   "foto": "ig-src/146/garden/pinas.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "arriba": 0.0,
+   "alto": 620,
+   "titulo": "Cada rincón <i>cuenta</i>",
+   "texto": "La chimenea, la escalera, las ventanas, la puerta de entrada y la mesa principal pueden redecorarse con motivos navideños. Y no hacen falta demasiados elementos, ni caros.",
+   "tam": 29
+  },
+  {
+   "tipo": "texto",
+   "tag": "QUÉ VAMOS A NECESITAR",
+   "titulo": "Todo sale <i>del jardín</i>",
+   "lista": [
+    "Ramas de pino, de eucalipto y de muérdago.",
+    "Hojas de níspero y de hiedra.",
+    "Manzanas verdes y rojas.",
+    "Piñas al natural, o pintadas o barnizadas.",
+    "Esferas de colores o metalizadas.",
+    "Cintas, lazos y moños de todos los colores."
+   ],
+   "tam": 32
+  },
+  {
+   "tipo": "apiladas",
+   "titulo": "Ideas <i>para copiar</i>",
+   "fotos": [
+    {
+     "foto": "ig-src/146/garden/trio.jpg",
+     "foco": [
+      0.5,
+      0.5
+     ],
+     "arriba": 0.0
+    },
+    {
+     "foto": "ig-src/146/garden/corona.jpg",
+     "foco": [
+      0.5,
+      0.5
+     ],
+     "arriba": 0.0
+    }
+   ],
+   "alto": 430,
+   "texto": "Arbolitos de suculentas, centros de mesa con velas y coronas para la puerta."
+  },
+  {
+   "tipo": "texto",
+   "foto": "ig-src/146/garden/mesa.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "arriba": 0.0,
+   "alto": 620,
+   "titulo": "Ramas de <i>sauce eléctrico</i>",
+   "texto": "Son maleables: sirven para armar diseños para las puertas, decorar el árbol o hacer esferas que marquen dónde se sienta cada comensal.",
+   "tam": 29
+  },
+  {
+   "tipo": "texto",
+   "tag": "LAS PLANTAS QUE YA TENEMOS",
+   "titulo": "Sin comprar <i>nada nuevo</i>",
+   "texto": "Luces LED delicadas entre las ramas o alrededor de las macetas crean una atmósfera cálida y festiva. Y unos pequeños adornos temáticos o cintas festivas suman un toque extra de alegría navideña.",
+   "tam": 34
+  },
+  {
+   "tipo": "cita",
+   "texto": "La idea es usar la imaginación con lo que tenemos en el jardín, para crear un clima cálido y contenedor para el festejo en familia.",
+   "firma": "Garden Club · Edición n° 146"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ],
+ "numero": "146",
+ "mes": "Diciembre 2026",
+ "pie": "San Diego La Revista",
+ "tapa": "public/ed/sd/146/tapa.jpg"
+}

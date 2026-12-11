@@ -1,0 +1,66 @@
+{
+ "salida": "/ig/146/notas/08-editorial-v2",
+ "seccion": "EDITORIAL",
+ "placas": [
+  {
+   "tipo": "portada",
+   "foto": "ig-src/146/editorial/casa.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "arriba": 0.0,
+   "titulo": "Gracias por un año <i>más juntos</i>",
+   "bajada": "San Diego La Revista despide el año agradeciendo a toda la comunidad. Ya son 12 años juntos.",
+   "alto": 700
+  },
+  {
+   "tipo": "foto",
+   "foto": "ig-src/146/editorial/pagina.jpg",
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "arriba": 0.0,
+   "ajuste": "entera"
+  },
+  {
+   "tipo": "texto",
+   "tag": "FIN DE AÑO",
+   "titulo": "Frenar, mirar atrás <i>y agradecer</i>",
+   "texto": "Este año, San Diego La Revista volvió a llegar a cada casa del Club para contar lo que pasa en nuestra comunidad: los campeonatos y los festejos, las cenas que reúnen a varias generaciones, los jardines que florecen y las historias de los socios.",
+   "tam": 36
+  },
+  {
+   "tipo": "texto",
+   "tag": "GRACIAS",
+   "titulo": "Nada de esto sería posible <i>sin ustedes</i>",
+   "texto": "Gracias a cada socio que nos abrió la puerta de su casa y nos contó su historia, a la Comisión Directiva y a las comisiones deportivas, a quienes nos mandaron fotos y recuerdos, y a los comercios y anunciantes que nos eligen edición tras edición.",
+   "tam": 34
+  },
+  {
+   "tipo": "cita",
+   "texto": "Ya son 12 años juntos, y eso nos llena de orgullo y de ganas de seguir.",
+   "firma": "Editorial · Edición n° 146"
+  },
+  {
+   "tipo": "texto",
+   "tag": "FELICES FIESTAS",
+   "titulo": "Compartiendo <i>y celebrando</i>",
+   "texto": "A toda la comunidad de San Diego le deseamos muy felices fiestas, que las disfruten en familia y con amigos, y un muy buen año nuevo. Que el año que empieza nos encuentre como siempre: compartiendo, celebrando y escribiendo juntos muchas páginas más.",
+   "tam": 34
+  },
+  {
+   "tipo": "cita",
+   "texto": "¡Felices fiestas y por muchos años más juntos!",
+   "firma": "María Victoria Gazzo · Directora editorial"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ],
+ "numero": "146",
+ "mes": "Diciembre 2026",
+ "pie": "San Diego La Revista",
+ "tapa": "public/ed/sd/146/tapa.jpg"
+}

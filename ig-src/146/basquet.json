@@ -1,0 +1,124 @@
+{
+ "salida": "/ig/146/notas/07-basquet-v2",
+ "seccion": "BÁSQUET",
+ "placas": [
+  {
+   "tipo": "portada",
+   "foto": "ig-src/146/basquet/hoy.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "arriba": 0.0,
+   "titulo": "Veinte años de básquet, <i>entre amigos</i>",
+   "bajada": "Empezó con unos piques entre socios y hoy San Diego llegó a tener tres equipos en la liga.",
+   "alto": 700
+  },
+  {
+   "tipo": "foto",
+   "foto": "ig-src/146/basquet/vieja.jpg",
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "arriba": 0.0,
+   "ajuste": "entera",
+   "texto": "Una foto de los primeros años, cuando todo empezaba."
+  },
+  {
+   "tipo": "cita",
+   "texto": "San Diego me devolvió las ganas de jugar.",
+   "firma": "Rauli Rodríguez"
+  },
+  {
+   "tipo": "apiladas",
+   "titulo": "Blanco, Verde <i>y Rosa</i>",
+   "fotos": [
+    {
+     "foto": "ig-src/146/basquet/poli.jpg",
+     "foco": [
+      0.5,
+      0.5
+     ],
+     "arriba": 0.0
+    },
+    {
+     "foto": "ig-src/146/basquet/rosa.jpg",
+     "foco": [
+      0.5,
+      0.45
+     ],
+     "arriba": 0.0
+    }
+   ],
+   "alto": 430,
+   "texto": "Los equipos de San Diego reunidos en el Poli, y el Rosa, el tercer equipo que se armó entre todos."
+  },
+  {
+   "tipo": "apiladas",
+   "fotos": [
+    {
+     "foto": "ig-src/146/basquet/pintor.jpg",
+     "foco": [
+      0.5,
+      0.45
+     ],
+     "arriba": 0.0
+    },
+    {
+     "foto": "ig-src/146/basquet/blanconegro.jpg",
+     "foco": [
+      0.5,
+      0.4
+     ],
+     "arriba": 0.0
+    }
+   ],
+   "alto": 500,
+   "texto": "Abril de 2012: San Diego frente a Pintor en el Poli. Y uno de los equipos con la camiseta blanca y negra."
+  },
+  {
+   "tipo": "par",
+   "titulo": "El Rauli <i>de los comienzos</i>",
+   "fotos": [
+    {
+     "foto": "ig-src/146/basquet/rauli-ayer.jpg",
+     "foco": [
+      0.5,
+      0.5
+     ],
+     "arriba": 0.0
+    },
+    {
+     "foto": "ig-src/146/basquet/rauli-hoy.jpg",
+     "foco": [
+      0.5,
+      0.3
+     ],
+     "arriba": 0.0
+    }
+   ],
+   "alto": 800,
+   "texto": "Con la camiseta de San Diego, ayer y hoy."
+  },
+  {
+   "tipo": "texto",
+   "foto": "ig-src/146/basquet/grupo.jpg",
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "arriba": 0.0,
+   "alto": 620,
+   "titulo": "¿Querés <i>jugar?</i>",
+   "texto": "Te esperamos en el Poli con el profe Juan: miércoles y viernes a las 20 h, y sábados a las 19 h. Instagram: @sandiego.basquet"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ],
+ "numero": "146",
+ "mes": "Diciembre 2026",
+ "pie": "San Diego La Revista",
+ "tapa": "public/ed/sd/146/tapa.jpg"
+}

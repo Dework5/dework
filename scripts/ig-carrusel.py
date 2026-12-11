@@ -95,6 +95,27 @@ def placa(s, i, n, d):
         return f'''<div class="p"><div style="position:absolute;top:{s.get("top", 80)}px;left:60px;right:60px">{tit}
 <div style="display:flex;gap:20px">{imgs}</div>
 <div class="baj" style="margin-top:30px">{s.get("texto", "")}</div></div>{pie}</div>'''
+    if t == 'apiladas':
+        # dos fotos horizontales, una arriba de la otra
+        fw, fh = W - 120, s.get('alto', 470)
+        imgs = ''.join(f'<img src="{uri(recorte(f["foto"], fw, fh, f.get("foco", (.5, .4)), f.get("arriba"), f.get("ajuste", "cubrir")))}" '
+                       f'style="width:{fw}px;height:{fh}px;border-radius:10px;display:block;margin-bottom:20px">' for f in s['fotos'])
+        tit = f'<h1 style="font-size:54px;margin-bottom:28px">{s["titulo"]}</h1>' if s.get('titulo') else ''
+        return f'''<div class="p"><div style="position:absolute;top:{s.get("top", 70)}px;left:60px;right:60px">{tit}{imgs}
+<div class="baj" style="margin-top:10px;font-size:28px">{s.get("texto", "")}</div></div>{pie}</div>'''
+    if t == 'texto':
+        # texto (párrafo y/o lista) con foto opcional arriba
+        alto = s.get('alto', 620)
+        img = ''
+        if s.get('foto'):
+            img = f'<img src="{uri(recorte(s["foto"], W, alto, s.get("foco", (.5, .4)), s.get("arriba"), s.get("ajuste", "cubrir")))}" style="position:absolute;top:0;left:0;width:{W}px;height:{alto}px">'
+        top = alto + 60 if img else 150
+        lista = ''.join(f'<li style="margin-bottom:10px">{x}</li>' for x in s.get('lista', []))
+        lista = f'<ul class="baj" style="padding-left:34px;font-size:{s.get("tam", 30)}px">{lista}</ul>' if lista else ''
+        par = f'<div class="baj" style="font-size:{s.get("tam", 30)}px">{s["texto"]}</div>' if s.get('texto') else ''
+        tag = f'<div class="tag">{s.get("tag", d["seccion"])}</div>' if not img else ''
+        return f'''<div class="p">{img}<div style="position:absolute;top:{top}px;left:60px;right:60px">{tag}
+<h1 style="font-size:{s.get("tamt", 62)}px">{s["titulo"]}</h1>{par}{lista}</div>{pie}</div>'''
     if t == 'cita':
         img = ''
         if s.get('foto'):

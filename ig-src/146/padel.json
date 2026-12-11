@@ -1,0 +1,126 @@
+{
+ "salida": "/ig/146/notas/09-padel-v2",
+ "seccion": "PÁDEL",
+ "placas": [
+  {
+   "tipo": "portada",
+   "foto": "ig-src/146/padel/grupo.jpg",
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "arriba": 0.0,
+   "titulo": "Una clase con <i>una campeona del mundo</i>",
+   "bajada": "Lili Patrón, pionera del pádel femenino argentino, llegó a San Diego con una clase temática para las jugadoras del Club.",
+   "alto": 700
+  },
+  {
+   "tipo": "texto",
+   "foto": "ig-src/146/padel/clase.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "arriba": 0.0,
+   "alto": 620,
+   "titulo": "Ejercicios, juego <i>y mucha risa</i>",
+   "texto": "Con micrófono y planilla en mano, Lili fue guiando cada ejercicio y corrigiendo golpes."
+  },
+  {
+   "tipo": "cita",
+   "texto": "Hay clases que se recuerdan por lo que se aprende y otras por quién las da.",
+   "firma": "Pádel · Clase temática"
+  },
+  {
+   "tipo": "datos",
+   "tag": "LA PROFE",
+   "titulo": "Quién es <i>Lili Patrón</i>",
+   "bajada": "Pionera del pádel femenino y campeona del mundo de tenis seniors.",
+   "items": [
+    [
+     "1988",
+     "Jugadora profesional y presidenta de la primera asociación de pádel femenino"
+    ],
+    [
+     "2017",
+     "Doble campeona del mundo de tenis seniors, en Miami"
+    ],
+    [
+     "2022",
+     "Campeona del mundo de tenis seniors en dobles damas, en Palm Beach"
+    ],
+    [
+     "2024",
+     "Selección argentina de veteranas en el Mundial de Pádel de Alicante"
+    ]
+   ]
+  },
+  {
+   "tipo": "texto",
+   "foto": "ig-src/146/padel/lili.jpg",
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "arriba": 0.0,
+   "ajuste": "entera",
+   "alto": 700,
+   "titulo": "Lili, <i>con las premiadas</i>",
+   "texto": "Lili Patrón, al centro, con gorra blanca y micrófono, junto a dos de las premiadas."
+  },
+  {
+   "tipo": "apiladas",
+   "titulo": "Sonrisas <i>y premios</i>",
+   "fotos": [
+    {
+     "foto": "ig-src/146/padel/p1.jpg",
+     "foco": [
+      0.5,
+      0.4
+     ],
+     "arriba": 0.0
+    },
+    {
+     "foto": "ig-src/146/padel/p2.jpg",
+     "foco": [
+      0.5,
+      0.4
+     ],
+     "arriba": 0.0
+    }
+   ],
+   "alto": 430,
+   "texto": "Las premiadas junto a Lili Patrón y las jugadoras de la clase."
+  },
+  {
+   "tipo": "apiladas",
+   "fotos": [
+    {
+     "foto": "ig-src/146/padel/p3.jpg",
+     "foco": [
+      0.5,
+      0.4
+     ],
+     "arriba": 0.0
+    },
+    {
+     "foto": "ig-src/146/padel/p4.jpg",
+     "foco": [
+      0.5,
+      0.4
+     ],
+     "arriba": 0.0
+    }
+   ],
+   "alto": 500,
+   "texto": "Gracias a Perfumum BUE by Marta Harff, Meraki y CoBerGrip, que acompañaron la jornada con los premios."
+  },
+  {
+   "tipo": "cierre"
+  }
+ ],
+ "numero": "146",
+ "mes": "Diciembre 2026",
+ "pie": "San Diego La Revista",
+ "tapa": "public/ed/sd/146/tapa.jpg"
+}

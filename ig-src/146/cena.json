@@ -1,0 +1,135 @@
+{
+ "salida": "/ig/146/notas/06-cena-v2",
+ "seccion": "GOLF",
+ "placas": [
+  {
+   "tipo": "portada",
+   "foto": "ig-src/146/cena/grupo.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "arriba": 0.0,
+   "titulo": "Una mesa, <i>cuatro décadas de historia</i>",
+   "bajada": "La primera Cena de Campeones reunió a varias generaciones de golfistas del Club, el sábado 21 de noviembre.",
+   "alto": 700
+  },
+  {
+   "tipo": "foto",
+   "foto": "ig-src/146/cena/campeones.jpg",
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "arriba": 0.0,
+   "texto": "Los campeones de hoy, con las copas. Delfina Plo Ardohain y Matías Zazzali cerraron el ingreso de honor."
+  },
+  {
+   "tipo": "cita",
+   "texto": "Campeones de distintas épocas que hacía años no se veían, y otros que se conocían solo por los nombres grabados en los trofeos.",
+   "firma": "Cena de Campeones · Golf"
+  },
+  {
+   "tipo": "apiladas",
+   "titulo": "Una noche pensada <i>en cada detalle</i>",
+   "fotos": [
+    {
+     "foto": "ig-src/146/cena/expres.jpg",
+     "foco": [
+      0.5,
+      0.35
+     ],
+     "arriba": 0.0
+    },
+    {
+     "foto": "ig-src/146/cena/menu.jpg",
+     "foco": [
+      0.5,
+      0.5
+     ],
+     "arriba": 0.0
+    }
+   ],
+   "alto": 430,
+   "texto": "Vinos, quesos, jazz y un lugar para cada invitado en la mesa principal."
+  },
+  {
+   "tipo": "par",
+   "titulo": "Historias que pasan <i>de mano en mano</i>",
+   "fotos": [
+    {
+     "foto": "ig-src/146/cena/mesa.jpg",
+     "foco": [
+      0.6,
+      0.4
+     ],
+     "arriba": 0.0
+    },
+    {
+     "foto": "ig-src/146/cena/adriana.jpg",
+     "foco": [
+      0.5,
+      0.3
+     ],
+     "arriba": 0.0
+    }
+   ],
+   "alto": 760,
+   "texto": "Mientras uno contaba su historia, toda la mesa escuchaba."
+  },
+  {
+   "tipo": "apiladas",
+   "fotos": [
+    {
+     "foto": "ig-src/146/cena/peluso.jpg",
+     "foco": [
+      0.5,
+      0.35
+     ],
+     "arriba": 0.0
+    },
+    {
+     "foto": "ig-src/146/cena/sofa.jpg",
+     "foco": [
+      0.5,
+      0.5
+     ],
+     "arriba": 0.0
+    }
+   ],
+   "alto": 500,
+   "texto": "Norberto Peluso, el capitán más antiguo, compartió recuerdos de los primeros años. Y campeones de distintas generaciones, junto a la copa."
+  },
+  {
+   "tipo": "apiladas",
+   "titulo": "Una bandera <i>para el recuerdo</i>",
+   "fotos": [
+    {
+     "foto": "ig-src/146/cena/bandera.jpg",
+     "foco": [
+      0.5,
+      0.5
+     ],
+     "arriba": 0.0
+    },
+    {
+     "foto": "ig-src/146/cena/brindis.jpg",
+     "foco": [
+      0.5,
+      0.4
+     ],
+     "arriba": 0.0
+    }
+   ],
+   "alto": 430,
+   "texto": "Todos firmaron la bandera de la primera edición. Y un brindis final, con la mesa de pie."
+  },
+  {
+   "tipo": "cierre"
+  }
+ ],
+ "numero": "146",
+ "mes": "Diciembre 2026",
+ "pie": "San Diego La Revista",
+ "tapa": "public/ed/sd/146/tapa.jpg"
+}
