@@ -1513,14 +1513,6 @@
   "aprobado": "2026-12-11"
  },
  {
-  "id": "borrar146-hipico-3placas",
-  "tipo": "borrar",
-  "cuando": "2026-12-11T19:50:00-03:00",
-  "borra": "carrusel146-hipico",
-  "imagenes": [],
-  "aprobado": "2026-12-11"
- },
- {
   "id": "historia146-tienta-20261211",
   "tipo": "historia",
   "cuando": "2026-12-11T21:00:00-03:00",
