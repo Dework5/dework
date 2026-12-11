@@ -3,6 +3,9 @@
 
 Uso:  python3 scripts/ig-carrusel.py ig-src/146/polo.json
 
+SIEMPRE 8 placas por carrusel (si no hay fotos suficientes, placas de texto: "texto", "cita", "datos").
+Tipos de placa: portada, foto, par (2 verticales), apiladas (2 horizontales), texto, cita, datos, cierre.
+
 Reglas de fotos (para no cortar cabezas):
   - cada foto lleva "foco": [x, y] (0..1) = punto que tiene que quedar adentro y centrado,
     normalmente el medio de las caras; el recorte nunca corta por encima de "arriba" (0..1).
@@ -148,6 +151,9 @@ def main(spec):
     out.mkdir(parents=True, exist_ok=True)
     for f in out.glob('*.jpg'): f.unlink()
     n = len(d['placas'])
+    # Regla de Vicky: todos los carruseles llevan SIEMPRE 8 placas; si no hay fotos, se completan con placas de texto (texto, cita, datos)
+    if n != 8:
+        sys.exit(f'✗ El carrusel tiene {n} placas y tienen que ser 8. Si faltan fotos, sumá placas "texto", "cita" o "datos".')
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--allow-file-access-from-files'])
         pg = b.new_page(viewport={'width': W, 'height': H})
