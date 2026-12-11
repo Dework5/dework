@@ -8,7 +8,12 @@ Reglas de fotos (para no cortar cabezas):
     normalmente el medio de las caras; el recorte nunca corta por encima de "arriba" (0..1).
   - "ajuste": "cubrir" (llena el recuadro) o "entera" (foto completa sobre fondo, sin recortar nada).
   Después de generar, SIEMPRE mirar cada placa antes de subirla.
+
+Regla de Vicky: TODOS los carruseles llevan 8 placas (portada + 6 + cierre).
+  Si no hay fotos suficientes, se completa con placas de texto ("texto" o "cita")
+  con frases de la nota. El script no arma un carrusel con otra cantidad.
 """
+PLACAS = 8
 import json, sys, base64, io, os, html
 from pathlib import Path
 from PIL import Image, ImageFilter
@@ -148,6 +153,8 @@ def main(spec):
     out.mkdir(parents=True, exist_ok=True)
     for f in out.glob('*.jpg'): f.unlink()
     n = len(d['placas'])
+    if n != PLACAS:
+        sys.exit(f'{spec}: tiene {n} placas y tienen que ser {PLACAS}. Si faltan fotos, sumá placas de texto o cita.')
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--allow-file-access-from-files'])
         pg = b.new_page(viewport={'width': W, 'height': H})
