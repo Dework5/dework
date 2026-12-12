@@ -1657,6 +1657,15 @@
   "aprobado": "2026-12-02"
  },
  {
+  "id": "historia146-coldwell-caba-20261214",
+  "tipo": "historia",
+  "cuando": "2026-12-14T16:30:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/coldwell-caba.jpg"
+  ],
+  "aprobado": "2026-12-12"
+ },
+ {
   "id": "historia146-merlin-20261214",
   "tipo": "historia",
   "cuando": "2026-12-14T18:00:00-03:00",
@@ -2060,6 +2069,15 @@
   "aprobado": "2026-12-02"
  },
  {
+  "id": "historia146-coldwell-caba-20261221",
+  "tipo": "historia",
+  "cuando": "2026-12-21T16:30:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/coldwell-caba.jpg"
+  ],
+  "aprobado": "2026-12-12"
+ },
+ {
   "id": "historia146-merlin-20261221",
   "tipo": "historia",
   "cuando": "2026-12-21T18:00:00-03:00",
@@ -2461,6 +2479,15 @@
    "/ig/146/historias/emma.jpg"
   ],
   "aprobado": "2026-12-02"
+ },
+ {
+  "id": "historia146-coldwell-caba-20261228",
+  "tipo": "historia",
+  "cuando": "2026-12-28T16:30:00-03:00",
+  "imagenes": [
+   "/ig/146/historias/coldwell-caba.jpg"
+  ],
+  "aprobado": "2026-12-12"
  },
  {
   "id": "historia146-merlin-20261228",

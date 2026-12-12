@@ -5,7 +5,7 @@
   "published_at": "2026-12-02T20:30:00.000Z",
   "cover_url": "/ed/sd/146/tapa.jpg",
   "pdf_url": "/ed/sd/146/San-Diego-La-Revista-146.pdf",
-  "page_count": 74,
+  "page_count": 75,
   "page_images_json": {
    "links": {
     "2": [
@@ -26,6 +26,96 @@
       "h": 1,
       "url": "https://www.dework.com.ar/ir/ancarola-racca",
       "title": "Ancarola & Racca"
+     }
+    ],
+    "4": [
+     {
+      "x": 0.0836,
+      "y": 0.2005,
+      "w": 0.8364,
+      "h": 0.063,
+      "page": 6,
+      "title": "Gracias por un año más juntos"
+     },
+     {
+      "x": 0.0836,
+      "y": 0.2686,
+      "w": 0.8364,
+      "h": 0.063,
+      "page": 8,
+      "title": "Maxi campeón"
+     },
+     {
+      "x": 0.0836,
+      "y": 0.3368,
+      "w": 0.8364,
+      "h": 0.063,
+      "page": 16,
+      "title": "Los mejores jinetes en San Diego"
+     },
+     {
+      "x": 0.0836,
+      "y": 0.4049,
+      "w": 0.8364,
+      "h": 0.063,
+      "page": 24,
+      "title": "San Diego, en las grandes ligas del polo"
+     },
+     {
+      "x": 0.0836,
+      "y": 0.473,
+      "w": 0.8364,
+      "h": 0.063,
+      "page": 29,
+      "title": "Una mesa, cuatro décadas de historia"
+     },
+     {
+      "x": 0.0836,
+      "y": 0.5411,
+      "w": 0.8364,
+      "h": 0.063,
+      "page": 40,
+      "title": "Veinte años de básquet, entre amigos"
+     },
+     {
+      "x": 0.0836,
+      "y": 0.6093,
+      "w": 0.8364,
+      "h": 0.063,
+      "page": 50,
+      "title": "Una clase con una campeona del mundo"
+     },
+     {
+      "x": 0.0836,
+      "y": 0.6774,
+      "w": 0.8364,
+      "h": 0.063,
+      "page": 54,
+      "title": "Pádel, amigos y medallas para todos"
+     },
+     {
+      "x": 0.0836,
+      "y": 0.7455,
+      "w": 0.8364,
+      "h": 0.063,
+      "page": 58,
+      "title": "Navidad en casa, con lo que da el jardín"
+     },
+     {
+      "x": 0.0836,
+      "y": 0.8136,
+      "w": 0.8364,
+      "h": 0.063,
+      "page": 68,
+      "title": "Plano del Club"
+     },
+     {
+      "x": 0.0836,
+      "y": 0.8817,
+      "w": 0.8364,
+      "h": 0.063,
+      "page": 70,
+      "title": "Servicios recomendados"
      }
     ],
     "5": [
@@ -142,106 +232,6 @@
       "title": "Coldwell Banker Wings"
      }
     ],
-    "74": [
-     {
-      "x": 0,
-      "y": 0,
-      "w": 1,
-      "h": 1,
-      "url": "https://www.dework.com.ar/ir/audi-buenos-aires",
-      "title": "Audi Buenos Aires"
-     }
-    ],
-    "4": [
-     {
-      "x": 0.0836,
-      "y": 0.2005,
-      "w": 0.8364,
-      "h": 0.063,
-      "page": 6,
-      "title": "Gracias por un año más juntos"
-     },
-     {
-      "x": 0.0836,
-      "y": 0.2686,
-      "w": 0.8364,
-      "h": 0.063,
-      "page": 8,
-      "title": "Maxi campeón"
-     },
-     {
-      "x": 0.0836,
-      "y": 0.3368,
-      "w": 0.8364,
-      "h": 0.063,
-      "page": 16,
-      "title": "Los mejores jinetes en San Diego"
-     },
-     {
-      "x": 0.0836,
-      "y": 0.4049,
-      "w": 0.8364,
-      "h": 0.063,
-      "page": 24,
-      "title": "San Diego, en las grandes ligas del polo"
-     },
-     {
-      "x": 0.0836,
-      "y": 0.473,
-      "w": 0.8364,
-      "h": 0.063,
-      "page": 29,
-      "title": "Una mesa, cuatro décadas de historia"
-     },
-     {
-      "x": 0.0836,
-      "y": 0.5411,
-      "w": 0.8364,
-      "h": 0.063,
-      "page": 40,
-      "title": "Veinte años de básquet, entre amigos"
-     },
-     {
-      "x": 0.0836,
-      "y": 0.6093,
-      "w": 0.8364,
-      "h": 0.063,
-      "page": 50,
-      "title": "Una clase con una campeona del mundo"
-     },
-     {
-      "x": 0.0836,
-      "y": 0.6774,
-      "w": 0.8364,
-      "h": 0.063,
-      "page": 54,
-      "title": "Pádel, amigos y medallas para todos"
-     },
-     {
-      "x": 0.0836,
-      "y": 0.7455,
-      "w": 0.8364,
-      "h": 0.063,
-      "page": 58,
-      "title": "Navidad en casa, con lo que da el jardín"
-     },
-     {
-      "x": 0.0836,
-      "y": 0.8136,
-      "w": 0.8364,
-      "h": 0.063,
-      "page": 68,
-      "title": "Plano del Club"
-     },
-     {
-      "x": 0.0836,
-      "y": 0.8817,
-      "w": 0.8364,
-      "h": 0.063,
-      "page": 70,
-      "title": "Servicios recomendados"
-     }
-    ],
     "70": [
      {
       "x": 0.7241,
@@ -250,6 +240,26 @@
       "h": 0.2246,
       "url": "https://www.dework.com.ar/ir/doya-wines",
       "title": "Doya Wines"
+     }
+    ],
+    "74": [
+     {
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "url": "https://www.dework.com.ar/ir/coldwell-banker-wings-caba",
+      "title": "Coldwell Banker Wings"
+     }
+    ],
+    "75": [
+     {
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "url": "https://www.dework.com.ar/ir/audi-buenos-aires",
+      "title": "Audi Buenos Aires"
      }
     ]
    },
@@ -710,7 +720,8 @@
     "71": "/ed/sd/146/p71-1600.webp",
     "72": "/ed/sd/146/p72-1600.webp",
     "73": "/ed/sd/146/p73-1600.webp",
-    "74": "/ed/sd/146/p74-1600.webp"
+    "74": "/ed/sd/146/p74-1600.webp",
+    "75": "/ed/sd/146/p75-1600.webp"
    },
    "avisos": [
     {
@@ -801,6 +812,12 @@
      "marca": "Coldwell Banker Wings",
      "imagen": "/ed/sd/146/p67-800.webp",
      "pagina": 67
+    },
+    {
+     "url": "https://www.dework.com.ar/ir/coldwell-banker-wings-caba",
+     "marca": "Coldwell Banker Wings",
+     "imagen": "/ed/sd/146/p74-800.webp",
+     "pagina": 74
     }
    ],
    "renderer": "dework-estudio",
@@ -819,7 +836,7 @@
    "errorPages": [],
    "isAllSpread": false,
    "isSpreadPDF": false,
-   "totalPdfPages": 74,
+   "totalPdfPages": 75,
    "pageDimensions": {
     "h": 841.89,
     "w": 595.276
