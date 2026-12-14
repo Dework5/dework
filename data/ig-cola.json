@@ -2693,5 +2693,30 @@
    "/ig/146/historias/colonia.jpg"
   ],
   "aprobado": "2026-12-02"
+ },
+ {
+  "id": "carrusel-golf-cierre-2026",
+  "tipo": "carrusel",
+  "cuando": "2026-12-13T21:40:00-03:00",
+  "imagenes": [
+   "/ig/golf-cierre-2026/01.jpg",
+   "/ig/golf-cierre-2026/02.jpg",
+   "/ig/golf-cierre-2026/03.jpg",
+   "/ig/golf-cierre-2026/04.jpg",
+   "/ig/golf-cierre-2026/05.jpg",
+   "/ig/golf-cierre-2026/06.jpg",
+   "/ig/golf-cierre-2026/07.jpg",
+   "/ig/golf-cierre-2026/08.jpg"
+  ],
+  "texto": "⛳ SAN DIEGO GOLF – CIERRE DE AÑO 2026\n\nHoy vivimos una jornada muy especial, celebrando el cierre del año de golf, con la entrega de premios y la consagración de nuestros campeones, compartiendo un hermoso momento en comunidad.\n\nNos queda para el recuerdo esta foto, todos juntos, bajo nuestra bandera argentina y junto al cartel de San Diego Golf, que refleja el sentido de pertenencia y la pasión que nos une. 🇦🇷\n\n¡Felicitaciones a todos los campeones y gracias a cada uno de ustedes por ser parte de esta gran comunidad!\n\n🎉 ¡Los esperamos el próximo sábado en la fiesta de fin de año para seguir celebrando juntos!\n\n🎄 Les deseamos una muy feliz Navidad y un excelente Año Nuevo, junto a sus seres queridos.\n\n¡Qué lindo es ser parte de San Diego!\n\nComisión de Golf ⛳\n\n@sandiegogolf\n\n#SanDiegoCountryClub #SanDiegoGolf #CountrySanDiego #SanDiegoLaRevista #Golf",
+  "etiquetas": [
+   {
+    "placa": 0,
+    "usuario": "sandiegogolf",
+    "x": 0.5,
+    "y": 0.78
+   }
+  ],
+  "aprobado": "2026-12-13"
  }
 ]
