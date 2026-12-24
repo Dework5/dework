@@ -2710,5 +2710,33 @@
   ],
   "texto": "⛳ SAN DIEGO GOLF – CIERRE DE AÑO 2026\n\nHoy vivimos una jornada muy especial, celebrando el cierre del año de golf, con la entrega de premios y la consagración de nuestros campeones, compartiendo un hermoso momento en comunidad.\n\nNos queda para el recuerdo esta foto, todos juntos, bajo nuestra bandera argentina y junto al cartel de San Diego Golf, que refleja el sentido de pertenencia y la pasión que nos une. 🇦🇷\n\n¡Felicitaciones a todos los campeones y gracias a cada uno de ustedes por ser parte de esta gran comunidad!\n\n🎉 ¡Los esperamos el próximo sábado en la fiesta de fin de año para seguir celebrando juntos!\n\n🎄 Les deseamos una muy feliz Navidad y un excelente Año Nuevo, junto a sus seres queridos.\n\n¡Qué lindo es ser parte de San Diego!\n\nComisión de Golf ⛳\n\n@sandiegogolf\n\n#SanDiegoCountryClub #SanDiegoGolf #CountrySanDiego #SanDiegoLaRevista #Golf",
   "aprobado": "2026-12-13"
+ },
+ {
+  "id": "post-fiestas-2026",
+  "tipo": "post",
+  "cuando": "2026-12-24T10:40:00-03:00",
+  "imagenes": [
+   "/ig/fiestas-2026/feed.jpg"
+  ],
+  "texto": "🎄✨ ¡Felices Fiestas!\nGracias por elegirnos y acompañarnos todo el año. Les deseamos una feliz Navidad y un 2027 lleno de encuentros en el Club. ¡Nos vemos en enero con una nueva edición! 💚\n#SanDiegoCountryClub #SanDiegoLaRevista #CountrySanDiego #FelicesFiestas",
+  "aprobado": "2026-12-24"
+ },
+ {
+  "id": "historia-fiestas-2026-navidad",
+  "tipo": "historia",
+  "cuando": "2026-12-24T10:40:00-03:00",
+  "imagenes": [
+   "/ig/fiestas-2026/historia.jpg"
+  ],
+  "aprobado": "2026-12-24"
+ },
+ {
+  "id": "historia-fiestas-2026-anio-nuevo",
+  "tipo": "historia",
+  "cuando": "2026-12-31T20:00:00-03:00",
+  "imagenes": [
+   "/ig/fiestas-2026/historia.jpg"
+  ],
+  "aprobado": "2026-12-24"
  }
 ]
